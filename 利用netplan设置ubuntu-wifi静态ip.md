@@ -30,4 +30,4 @@ routes: 网关
 
 编辑完后```:wq```保存并退出
 
-## ```sudo netpla napply```应用设置
+## ```sudo netplan apply```应用设置
