@@ -19,13 +19,19 @@
 ![64aa597372cc91abcd91f918f1328918](https://github.com/user-attachments/assets/5f1fba60-9555-419b-ac4b-f4808e0b19fb)
 
 wlan0: 网口名 ，改成你刚刚记的
+
 dhcp4: 动态分配ipv4地址, bool类型，false关闭
+
 access-points: 
+
   "wifi名字":
     password: "wifi密码"
+
 addresses:
   - 静态ip地址
+
 nameservers: dns地址 如ipv4=192.168.0.3, 则dns为192.168.0.1, 与子网掩码的位数有关
+
 routes: 网关
 
 编辑完后```:wq```保存并退出
