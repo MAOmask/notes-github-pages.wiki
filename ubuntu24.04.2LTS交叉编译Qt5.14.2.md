@@ -1,0 +1,145 @@
+环境配置：
+操作系统: ubuntu24.04.2LTS
+交叉编译工具链: gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu
+Qt版本: 5.14.2
+
+目的:
+交叉编译qt源码, 获取arm版的qmake
+
+参考文档/视频:
+https://blog.csdn.net/jin787730090/article/details/124624798
+
+https://www.bilibili.com/video/BV1ha41117Wu/?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
+## **$\color{red}{编译arm版的qmake一定要下载.tar.gz后缀的，否则会出现windows换行符问题!!}$**
+
+# 一、环境准备
+命令行输入:
+```
+sudo aptupdate
+sudo apt install build-essential libgl1-mesa-dev gperf libclang-dev flex bison llvm -y
+sudo apt install python -y
+sudo apt install python-dev -y
+sudo apt install python-pip -y
+ 
+#注意，一些较新的系统可能没有这几个包，需要修改为：
+sudo apt install python2 -y
+sudo apt install python2-dev -y
+sudo apt install python3 -y
+sudo apt install python3-dev -y
+sudo apt install python3-pip -y
+```
+# 二、下载相关工具
+
+## 下载qt源码
+[点击下载qt源码(需梯子)](https://download.qt.io/archive/qt/5.14/5.14.2/single/)
+
+源网址: https://download.qt.io/archive/qt/5.14/5.14.2/single/
+
+![image](https://github.com/user-attachments/assets/42d13fb9-6e0a-406c-97d3-db259d0c3e49)
+选择.tar.gz的（linux都选这个）
+![image](https://github.com/user-attachments/assets/660013df-1daa-4f52-869e-c1b3146f35c8)
+
+## 下载交叉编译工具
+[点击下载交叉编译工具链](https://snapshots.linaro.org/gnu-toolchain/14.0-2023.06-1/aarch64-linux-gnu/)
+
+源地址：https://snapshots.linaro.org/gnu-toolchain/14.0-2023.06-1/aarch64-linux-gnu/
+
+选择[gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu.tar.xz]
+![9014d60b-e3a1-461d-9e50-33c641e145cb](https://github.com/user-attachments/assets/a6e75188-ca72-45e3-a830-805b787b5b9d)
+
+下载后解压到你记得的目录，然后添加到环境变量
+
+解压命令格式
+```
+tar -xzvf 文件.tar.gz -C /目标/路径
+```
+编辑环境变量
+```
+sudo vim ~/.bashrc
+```
+在最后一行添加
+```
+export PATH="/xxx/gcc-linaro-11.2.1-2022.02-x86_64_aarch64-linux-gnu/bin:$PATH"
+```
+
+# 三、配置qt源码文件
+在源码文件夹内创建**build**目录用来存储编译的文件
+```
+mkdir build
+```
+在build目录内创建编译脚本文件
+```
+cd build
+touch configure.sh
+chmod +x configure.sh
+```
+编写脚本```sudo vim configure.sh```
+
+按```i```填写以下内容
+```
+#! /bin/bash
+
+../configure -v \
+-prefix /home/mao/cache/qt-everywhere-src-5.14.2/build/opt/Qt/5.14.2/ \
+-opensource \
+-confirm-license \
+-release \
+-xplatform linux-arm-gnu-g++ \
+-make libs \
+-nomake examples \
+-nomake tools \
+-nomake tests \
+-no-openssl \
+-no-opengl \
+-skip qt3d \
+-skip qtandroidextras \
+-skip qtcharts \
+-skip qtdatavis3d \
+-skip qtdoc \
+-skip qtgamepad \
+-skip qtlocation \
+-skip qtlottie \
+-skip qtmacextras \
+-skip qtpurchasing \
+-skip qtquick3d \
+-skip qtquicktimeline \
+-skip qtspeech \
+-skip qtsvg \
+```
+
+```! /bin/bash```声明这是一个shell脚本
+
+```../configure \```回到上级目录执行configure程序, "\"转义回车换行符
+
+```-prefix```预定安装目录
+
+```-skip *** \```跳过某个安装
+其余的不会的放ai问
+
+按```esc```键退出编辑模式, 输入```:wq```保存并退出
+
+# 四、编译qt源码
+## 运行脚本文件
+```./configure.sh```
+
+$\color{red}{问题1}$
+我运行时出现多个这种问题
+```
+/home/mao/cache/qt-everywhere-src-5.14.2/qtbase/include/QtCore/../../src/corelib/global/qfloat16.h:295:7: error: ‘numeric_limits’ is not a class template
+  295 | class numeric_limits<QT_PREPEND_NAMESPACE(qfloat16)> : public numeric_limits<float>
+      |       ^~~~~~~~~~~~~~
+```
+解决办法:
+到对应文件下添加头文件
+```#include <limits>```
+
+## 编译文件
+在build目录下执行```make```
+
+## 安装文件
+在build目录下执行```make install```
+
+$\color{red}{在编译和安装时可能会多次出现问题1}$
+
+# 结束
