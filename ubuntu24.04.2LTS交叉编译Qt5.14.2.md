@@ -64,6 +64,21 @@ export PATH="/xxx/gcc-linaro-11.2.1-2022.02-x86_64_aarch64-linux-gnu/bin:$PATH"
 ```
 
 # 三、配置qt源码文件
+## 更改linux-arm-gcc的qmake.conf
+在目录```/home/mao/cache/qt-everywhere-src-5.14.2/qtbase/mkspecs/```下
+
+新建目录 ```cp -rf linux-arm-gnueabi-g++/ linux-arm-gnu-g++/```
+
+编辑qmake.conf```/home/mao/cache/qt-everywhere-src-5.14.2/qtbase/mkspecs/linux-arm-gnu-g++/qmake.conf```
+![c1edbee5-fb04-4aeb-b560-81a4cbb37a6a](https://github.com/user-attachments/assets/9d2758a9-f0d6-4bfd-99b8-55a85f70f75f)
+
+### 红框内的路径改为你交叉编译器的路径以及 $\color{red}{相应文件}$
+
+![2812d855-7290-4b7b-b76d-568aeb768a52](https://github.com/user-attachments/assets/5bdc402c-7829-4d25-9d38-270f6f3084a5)
+
+```:wq```保存文件
+
+## 编写脚本文件
 在源码文件夹内创建**build**目录用来存储编译的文件
 ```
 mkdir build
@@ -113,6 +128,8 @@ chmod +x configure.sh
 ```../configure \```回到上级目录执行configure程序, "\"转义回车换行符
 
 ```-prefix```预定安装目录
+
+```-xplatform linux-arm-gnu-g++ \``` 是刚刚编写qmake.conf的文件夹
 
 ```-skip *** \```跳过某个安装
 其余的不会的放ai问
