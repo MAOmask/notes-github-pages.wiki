@@ -1,12 +1,17 @@
 环境配置：
+
 操作系统: ubuntu24.04.2LTS
+
 交叉编译工具链: gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu
+
 Qt版本: 5.14.2
 
 目的:
+
 交叉编译qt源码, 获取arm版的qmake
 
 参考文档/视频:
+
 https://blog.csdn.net/jin787730090/article/details/124624798
 
 https://www.bilibili.com/video/BV1ha41117Wu/?spm_id_from=333.1007.top_right_bar_window_history.content.click
