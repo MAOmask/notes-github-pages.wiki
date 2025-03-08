@@ -80,6 +80,8 @@ export PATH="/xxx/gcc-linaro-11.2.1-2022.02-x86_64_aarch64-linux-gnu/bin:$PATH"
 
 ## 编写脚本文件
 在源码文件夹内创建**build**目录用来存储编译的文件
+如```/home/mao/cache/qt-everywhere-src-5.14.2/```
+
 ```
 mkdir build
 ```
