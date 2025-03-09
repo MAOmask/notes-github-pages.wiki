@@ -128,3 +128,9 @@ cmake_gui ..
 ## 4.开始安装
 
 执行make install
+
+# 结束
+
+你醒了^_^你已经变成ARM了^_^
+![be3655a4-a02e-4038-a1bf-897bc9afb1c8](https://github.com/user-attachments/assets/cfed78e6-aab9-45d6-a331-d8e6bf198e0a)
+
