@@ -1,16 +1,23 @@
-环境配置
+    环境配置
 
-操作系统: ubuntu24.04.2LTS
+    操作系统: ubuntu24.04.2LTS
 
-交叉编译工具链: gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu
+    交叉编译工具链: gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu
 
-opencv: opencv_4.5.2, opencv_contrib_4.5.2
+    opencv: opencv_4.5.2, opencv_contrib_4.5.2
 
-参考文档:
+***
 
-https://blog.csdn.net/zhiyuan2021/article/details/127197036?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522eba042841657114223b524e6fcb725ef%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=eba042841657114223b524e6fcb725ef&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-2-127197036-null-null.142^v102^pc_search_result_base7&utm_term=%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91opencv&spm=1018.2226.3001.4187
+    参考文档:
 
-https://blog.csdn.net/u010571709/article/details/122103591
+    https://blog.csdn.net/zhiyuan2021/article/details/127197036?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522eba042841657114223b524e6fcb725ef%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=eba042841657114223b524e6fcb725ef&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-2-127197036-null-null.142^v102^pc_search_result_base7&utm_term=%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91opencv&spm=1018.2226.3001.4187
+
+    https://blog.csdn.net/u010571709/article/details/122103591
+***
+贴一个已经编译好的:
+
+    链接: https://pan.baidu.com/s/1DKwbfoUaelWNC8N8NsKbVg?pwd=jsp8 提取码: jsp8 
+--来自百度网盘超级会员v6的分享
 
 ***
 
