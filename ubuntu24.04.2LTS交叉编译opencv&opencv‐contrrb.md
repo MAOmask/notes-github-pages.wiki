@@ -4,28 +4,33 @@
 
 交叉编译工具链: gcc-linaro-14.0.0-2023.06-x86_64_aarch64-linux-gnu
 
-opencv: opencv_4.10.0, opencv-contrib_4.10.0
+opencv: opencv_4.5.2, opencv_contrib_4.5.2
 
-libpng: libpng1.6.47
+参考文档:
+
+https://blog.csdn.net/zhiyuan2021/article/details/127197036?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522eba042841657114223b524e6fcb725ef%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=eba042841657114223b524e6fcb725ef&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-2-127197036-null-null.142^v102^pc_search_result_base7&utm_term=%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91opencv&spm=1018.2226.3001.4187
+
+https://blog.csdn.net/u010571709/article/details/122103591
 
 ***
 
 # 一、下载相关工具
 
 ## 下载opencv源码
-[点击下载opencv4.10.0源码](https://github.com/opencv/opencv/archive/refs/tags/4.10.0.tar.gz)
+[点击下载opencv4.5.2源码](https://github.com/opencv/opencv/archive/refs/tags/4.5.2.tar.gz)
 
 源网址: https://github.com/opencv/opencv/releases
 
 选择.tar.gz的（linux都选这个）
 
-![ebb0410a-3744-4bd9-beb9-c45d438d7d81](https://github.com/user-attachments/assets/93563d8b-0bf3-464f-9eeb-18410706e2db)
+![e7e1488c-a089-4a5e-911e-cdaf40528a41](https://github.com/user-attachments/assets/f33888ba-5a82-418b-bf54-008d9cea760a)
 
-[点击下载opencv_contrib_4.10.0](https://github.com/opencv/opencv_contrib/archive/refs/tags/4.10.0.tar.gz)
+[点击下载opencv_contrib_4.5.2](https://github.com/opencv/opencv_contrib/archive/refs/tags/4.5.2.tar.gz)
 
-源网址：https://github.com/opencv/opencv_contrib/releases/tag/4.10.0
+源网址：https://github.com/opencv/opencv_contrib/tags
 
-![07f6944f-4af1-4f48-96ad-efb945f904c5](https://github.com/user-attachments/assets/219ac61d-f79e-4795-bcdd-614e50b78a21)
+![b838de18-fd72-4a97-bf50-b3f1c581266f](https://github.com/user-attachments/assets/2a314c31-1065-4448-9d53-4b999a487927)
+
 
 ## 下载交叉编译工具
 [点击下载交叉编译工具链](https://snapshots.linaro.org/gnu-toolchain/14.0-2023.06-1/aarch64-linux-gnu/)
@@ -50,36 +55,76 @@ sudo vim ~/.bashrc
 export PATH="/xxx/gcc-linaro-11.2.1-2022.02-x86_64_aarch64-linux-gnu/bin:$PATH"
 ```
 
-## 下载libpng源码 (可选) 我缺少这个
-
-[点击下载libpng_1.6.47](https://jaist.dl.sourceforge.net/project/libpng/libpng16/1.6.47/libpng-1.6.47.tar.gz)
-
-源网址: https://jaist.dl.sourceforge.net/project/libpng/libpng16/1.6.47/
-
-![342abe98-442e-49db-97e2-58de92ef8c61](https://github.com/user-attachments/assets/8e8b6209-2033-4dc7-8fd5-5dfca729800a)
-
 # 二、编译
 
-# 1.交叉编译libpng(可选)
-解压后进入libpng源码目录
-![8b42f005-a5c4-4ff7-8753-3e34a27098fa](https://github.com/user-attachments/assets/5d918192-ea16-43f2-921e-f86396b424b0)
+## 1.创建编译目录和安装目录
+我的opencv存放路径为`/home/mao/下载/opencv-4.5.2`, 根据你自己的路径作修改
+传送到opencv-4.5.2源码目录
+```
+cd /home/mao/下载/opencv-4.5.2
+```
+创建目录并转移到build目录
+```
+mkdir arm64_build opencv452arm64 && cd arm64_build
+```
 
-创建build目录用于存放编译文件
-```mkdir build && cd build```
+## 2.配置编译选项
 
-使用cmake编译
-```cmake-gui ..```
-
-![9f60fe7b-8cb2-4446-b960-d51b0704b789](https://github.com/user-attachments/assets/ee93eb67-cea6-452c-a50d-fcd5acd86717)
+执行
+```
+cmake_gui ..
+```
 
 点击configure
-![75e8d258-79cd-4f4c-be41-748219e7ab15](https://github.com/user-attachments/assets/ab72b656-9c69-43fd-a915-cb80d36092bf)
+出现编译选项
+选择如下
 
-选择交叉编译模式
-![48e2fdf4-9547-416e-9e66-14235743fb15](https://github.com/user-attachments/assets/c08aafd5-4904-499a-a62b-f2c507b3c85b)
+点击next
+再弹出窗口中如下设置
 
-operating System写Linux
-C和C++分别选择刚刚解压的交叉编译器的`aarch64-linux-gnu-gcc``aarch64-linux-gnu-g++`文件
-Target Root选择交叉编译器的bin目录
-![f7b1d933-06db-409f-a3e5-217e0c39a5ff](https://github.com/user-attachments/assets/c2c31a6b-2645-4e86-b5fc-f97fcad17354)
+点击finish
 
+打勾Advanced，点击`+Add Entry`
+添加`ZLIB_INCLUDE_DIR`, 类型选择`PATH`, 
+内容是opencv源码下的zlib文件夹`/home/mao/下载/opencv-4.5.2/3rdparty/zlib`
+
+`Search`栏搜索`WITH_1394`并取消打勾
+
+`Search`栏搜索`gst`,并取消`WITH_GSTREAMER``WITH_GSTREAMER_0_10`
+
+`Search`栏搜索`gtk`,并取消`WITH_GTK``WITH_GTK_2_x`
+
+解决
+报错:undefined reference to `png_do_expand_palette_rgb8_neon‘
+
+`Search`栏搜索`png`,打勾选上`BUILD_PNG``WITH_PNG` 并且
+打开opencv源码目录，编辑文件 vim 3rdparty/libpng/pngpriv.h
+在对应行注释`#  if (defined(__ARM_NEON__) || defined(__ARM_NEON)) && \`
+
+并添加`# if defined(PNG_ARM_NEON) && (defined(__ARM_NEON__) || defined(__ARM_NEON)) && \`
+```
+ 130 /* #  if (defined(__ARM_NEON__) || defined(__ARM_NEON)) && \ */
+ 131 # if defined(PNG_ARM_NEON) && (defined(__ARM_NEON__) || defined(__ARM_NEON)) && \
+ 132    defined(PNG_ALIGNED_MEMORY_SUPPORTED)
+ 133 #     define PNG_ARM_NEON_OPT 2
+ 134 #  else
+ 135 #     define PNG_ARM_NEON_OPT 0
+ 136 #  endif
+ 137 #endif
+```
+
+`Search`栏搜索`INSTALL_PRIFIX`, 修改为你的安装路径
+
+`Search`栏搜索`MODUL`， 添加opencv_contrib的模型，自行决定,我的是face
+
+
+再次点击`configure`, 直到没有红框为止, 点击`Genarate`
+
+关闭cmake_gui
+
+## 3.开始编译
+在`arm64_build`执行 make -j4
+
+## 4.开始安装
+
+执行make install
