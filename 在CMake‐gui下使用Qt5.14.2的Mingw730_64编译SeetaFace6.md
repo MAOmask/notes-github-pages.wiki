@@ -26,7 +26,7 @@
 我这里放上全文件的毒盘连接: 
 https://pan.baidu.com/s/1Y6SPSck9LSLDJsvspEEDFg?pwd=jk7y 提取码: jk7y 
 
-# 二、开始编译Seetaface6
+# 二、开始编译Seetaface6前置文件
 (各个软件的安装这里就不赘述了)
 
 **$\color{red}{注意编译顺序!!!}$**
@@ -35,8 +35,6 @@ https://pan.baidu.com/s/1Y6SPSck9LSLDJsvspEEDFg?pwd=jk7y 提取码: jk7y
     (1). Openrolezoo
     (2). SeetaAuthorize
     (3). TenniS
-    (4). FaceBoxes
-    (5). FaceRecognizer6
 
 ## 2. 创建编译和安装目录
 
@@ -192,7 +190,9 @@ C:\baidunetdiskdownload\seetaface6\TenniS\src\runtime\importor.cpp:30:31: error:
 
 `mingw32-make install`
 
-## 6. 编译**SeetaEyeStateDetector**
+# 三、编译**Seetaface6** 所有模块
+
+## 1. 编译**SeetaEyeStateDetector**
 
 编辑CMakeList文件
 ![image](https://github.com/user-attachments/assets/4efd445e-1d24-494e-b147-49d829415aa2)
@@ -217,5 +217,10 @@ cmake
 ![image](https://github.com/user-attachments/assets/2e262e57-42ed-4876-8f5f-752bbc8431da)
 
 编译、安装
+$\color{red}{后续所有模块都按照这个方式编译}$
 
+![image](https://github.com/user-attachments/assets/7631beda-af9e-4a30-b16e-f067dc8e53a4)
 
+## 2. 编译**FaceAntiSpoofingX6**
+
+...
