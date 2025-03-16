@@ -219,6 +219,11 @@ cmake
 编译、安装
 $\color{red}{后续所有模块都按照这个方式编译}$
 
+    删除CMakeList的Force
+    填写CMake-gui信息
+    configure后指定bin下的文件
+    mingw32-make && mingw32-make install
+
 ![image](https://github.com/user-attachments/assets/7631beda-af9e-4a30-b16e-f067dc8e53a4)
 
 ## 2. 编译**FaceAntiSpoofingX6**
