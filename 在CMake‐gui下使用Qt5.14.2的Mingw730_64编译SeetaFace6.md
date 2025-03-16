@@ -92,9 +92,9 @@ CMake Error: CMake was unable to find a build program corresponding to "MinGW Ma
 
 在搜索栏中搜索并改写以下值
 
-    PLATFORM = x86
-    CMAKE_BUILD_TYPE = Release
-    CMAKE_INSTALL_PREFIX = C:/baidunetdiskdownload/seetaface6/install(你自己的安装目录)
+    PLATFORM=x64 (如果是32为平台就写x86)
+    CMAKE_BUILD_TYPE=Release
+    CMAKE_INSTALL_PREFIX=C:/baidunetdiskdownload/seetaface6/install (你自己的安装目录)
     ORZ_WITH_OPENSSL=OFF
 
 依次点击, Configure, Generate
@@ -114,8 +114,37 @@ CMake Error: CMake was unable to find a build program corresponding to "MinGW Ma
 ![image](https://github.com/user-attachments/assets/e1728db6-3dae-4d5c-b0d0-fc58a634b321)
 ![image](https://github.com/user-attachments/assets/a43b7694-7a9e-4acc-81a4-9a635346bb4b)
 
-$\color{red}{报错2.3.3}$
+$\color{red}{报错2.3.3}$: error: 'function' in namespace 'std' does not name a template type 
+"using allocator = std::function<std::shared_ptr<void>(size_t)>;"
 
 ![image](https://github.com/user-attachments/assets/8a900c00-2b8d-4f75-be31-1c084c8f8559)
 
+在`seetaface6/OpenRoleZoo/include/orz/mem/pot.h`中添加`#include <functional>`头文件
+
+![image](https://github.com/user-attachments/assets/662215ff-5fc0-4473-953a-5250aefe60a7)
+
+重新继续mingw32-make
+
+编译成功，安装`mingw32-make install`
+
+![image](https://github.com/user-attachments/assets/a8d6e416-94c8-413c-9dba-56f5c7ee714c)
+
+## 4. 开始编译**SeetaAuthorize**
+
+和刚刚一样，这里不赘述了, 注意我的build换成了对应的文件夹
+
+![image](https://github.com/user-attachments/assets/11bf7d87-40c4-4353-a91a-42f0a5f16be3)
+
+    PLATFORM=x64
+    CMAKE_BUILD_TYPE=Release
+    CMAKE_INSTALL_PREFIX=C:/baidunetdiskdownload/seetaface6/install
+    ORZ_WITH_OPENSSL=OFF
+    ORZ_ROOT_DIR=C:/baidunetdiskdownload/seetaface6/install (编译Zoo时的安装目录, 注意是 "/" 不是 "\")
+    LIB_ROOT_DIR=C:/baidunetdiskdownload/seetaface6/install/lib/x64/libORZ_static.a (没有的话点击Add Entry添加)
+
+![image](https://github.com/user-attachments/assets/d9cc070e-bcad-4b2b-a7d7-a6bc18463a75)
+
+还是一样到对应的build目录下执行:mingw32-make, mingw32-make install
+
+## 5. 开始编译**TenniS**
 
