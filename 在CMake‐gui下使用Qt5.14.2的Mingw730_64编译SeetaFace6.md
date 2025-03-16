@@ -201,14 +201,14 @@ cmake
 
     PLATFORM=x64
     CMAKE_BUILD_TYPE=Release
-    CMAKE_INSTALL_PREFIX=D:/nbook/SeetaFace/install
+    CMAKE_INSTALL_PREFIX=C:/baidunetdiskdownload/seetaface6/install
     ORZ_WITH_OPENSSL=OFF
-    ORZ_ROOT_DIR=D:/nbook/SeetaFace/install/
+    ORZ_ROOT_DIR=C:/baidunetdiskdownload/seetaface6/install
     CONFIGURATION=Release
     SEETA_AUTHORIZE=OFF
     SEETA_MODEL_ENCRYPT=ON
-​​​​​​​    SeetaAuthorize_dir=D:/nbook/SeetaFace/install/
-    CMAKE_MODULE_PATH=D:/nbook/SeetaFace/install/cmake
+​​​​​​​    SeetaAuthorize_dir=C:/baidunetdiskdownload/seetaface6/install
+    CMAKE_MODULE_PATH=C:/baidunetdiskdownload/seetaface6/install/cmake
 
 点击configure
 
