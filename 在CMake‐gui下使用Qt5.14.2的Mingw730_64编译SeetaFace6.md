@@ -192,7 +192,7 @@ C:\baidunetdiskdownload\seetaface6\TenniS\src\runtime\importor.cpp:30:31: error:
 
 # 三、编译**Seetaface6** 所有模块
 
-## 1. 编译**SeetaEyeStateDetector**
+## 1. 编译**SeetaEyeStateDetector**示例
 
 编辑CMakeList文件
 ![image](https://github.com/user-attachments/assets/4efd445e-1d24-494e-b147-49d829415aa2)
@@ -207,7 +207,7 @@ cmake
     CONFIGURATION=Release
     SEETA_AUTHORIZE=OFF
     SEETA_MODEL_ENCRYPT=ON
-​​​​​​​    SeetaAuthorize_dir=C:/baidunetdiskdownload/seetaface6/install
+    SeetaAuthorize_dir=C:/baidunetdiskdownload/seetaface6/install
     CMAKE_MODULE_PATH=C:/baidunetdiskdownload/seetaface6/install/cmake
 
 点击configure
