@@ -25,3 +25,97 @@
 值得注意的是，文件夹后面带 "@" 的要点进去下载，不然只能下载一个空文件夹
 我这里放上全文件的毒盘连接: 
 https://pan.baidu.com/s/1Y6SPSck9LSLDJsvspEEDFg?pwd=jk7y 提取码: jk7y 
+
+# 二、开始编译Seetaface6
+(各个软件的安装这里就不赘述了)
+
+**$\color{red}{注意编译顺序!!!}$**
+
+## 1.编译顺序
+  (1). Openrolezoo
+  (2). SeetaAuthorize
+  (3). TenniS
+  (4). FaceBoxes
+  (5). FaceRecognizer6
+
+## 2. 创建编译和安装目录
+
+![image](https://github.com/user-attachments/assets/ee3131e8-6ec5-44d3-b2e6-e6469b287e72)
+
+## 3. 编译OpenroleZoo
+
+打开 cmake-gui
+
+![image](https://github.com/user-attachments/assets/ecf4f5a2-2ad5-439d-ab4b-5e504742ddc8)
+
+![image](https://github.com/user-attachments/assets/0902e97e-a344-4a06-b6e2-60e515a44786)
+
+![image](https://github.com/user-attachments/assets/d81b8d0e-d460-48be-a8c5-079f847c15e3)
+
+使用Qt内的Mingw，C用gcc，C++用g++
+
+![image](https://github.com/user-attachments/assets/6e30c47a-8ab6-42d5-a622-6ba50d69c68f)
+
+![image](https://github.com/user-attachments/assets/45f501e5-4f7e-43c3-b089-cb3c444dafd4)
+
+点击finish
+
+如果出现如下报错:
+
+$\color{red}{报错2.3.1}$
+
+```
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+```
+
+则更改源码目录下的CMakeList文件内红框的值为3.5
+
+![image](https://github.com/user-attachments/assets/87d86870-0838-43e0-afbc-02275122f251)
+
+$\color{red}{报错2.3.2}$
+
+```
+CMake Error: CMake was unable to find a build program corresponding to "MinGW Makefiles".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
+```
+
+点击Advanced, 在Search栏里搜索CMAKE_MAKE_PROGRAM, 选择Tools路径下的mingw32-make.exe, 若没有显示此栏则点击Add Entry添加, 
+
+![image](https://github.com/user-attachments/assets/d4752d56-0ba7-4e84-a7c5-3fa295033f47)
+
+(如果没有)
+![image](https://github.com/user-attachments/assets/11ef0ede-767d-4ec7-9bc3-c96eef1c92da)
+
+在搜索栏中搜索并改写以下值
+
+    PLATFORM = x86
+    CMAKE_BUILD_TYPE = Release
+    CMAKE_INSTALL_PREFIX = C:/baidunetdiskdownload/seetaface6/install(你自己的安装目录)
+    ORZ_WITH_OPENSSL=OFF
+
+依次点击, Configure, Generate
+
+![image](https://github.com/user-attachments/assets/454a8e05-abb6-4115-849c-67ba0e45a64e)
+
+![image](https://github.com/user-attachments/assets/0844258a-909f-42e6-9a7f-ef2af989491d)
+
+关闭gui
+
+使用cmd进入到刚刚的build目录下
+
+![image](https://github.com/user-attachments/assets/06070162-6bbe-4416-a7be-a2e808dde392)
+
+使用mingw32-make命令, 若没有这个命令添加环境变量
+
+![image](https://github.com/user-attachments/assets/e1728db6-3dae-4d5c-b0d0-fc58a634b321)
+![image](https://github.com/user-attachments/assets/a43b7694-7a9e-4acc-81a4-9a635346bb4b)
+
+$\color{red}{报错2.3.3}$
+
+![image](https://github.com/user-attachments/assets/8a900c00-2b8d-4f75-be31-1c084c8f8559)
+
+
