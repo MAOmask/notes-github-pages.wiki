@@ -32,11 +32,11 @@ https://pan.baidu.com/s/1Y6SPSck9LSLDJsvspEEDFg?pwd=jk7y 提取码: jk7y
 **$\color{red}{注意编译顺序!!!}$**
 
 ## 1.编译顺序
-  (1). Openrolezoo
-  (2). SeetaAuthorize
-  (3). TenniS
-  (4). FaceBoxes
-  (5). FaceRecognizer6
+    (1). Openrolezoo
+    (2). SeetaAuthorize
+    (3). TenniS
+    (4). FaceBoxes
+    (5). FaceRecognizer6
 
 ## 2. 创建编译和安装目录
 
@@ -88,6 +88,7 @@ CMake Error: CMake was unable to find a build program corresponding to "MinGW Ma
 ![image](https://github.com/user-attachments/assets/d4752d56-0ba7-4e84-a7c5-3fa295033f47)
 
 (如果没有)
+
 ![image](https://github.com/user-attachments/assets/11ef0ede-767d-4ec7-9bc3-c96eef1c92da)
 
 在搜索栏中搜索并改写以下值
@@ -147,4 +148,74 @@ $\color{red}{报错2.3.3}$: error: 'function' in namespace 'std' does not name a
 还是一样到对应的build目录下执行:mingw32-make, mingw32-make install
 
 ## 5. 开始编译**TenniS**
+    PLATFORM=x64
+    CMAKE_BUILD_TYPE=Release
+    CMAKE_INSTALL_PREFIX=C:/baidunetdiskdownload/seetaface6/install
+    ORZ_WITH_OPENSSL=OFF
+    ORZ_ROOT_DIR=C:/baidunetdiskdownload/seetaface6/install
+    CONFIGURATION=Release
+    TS_USE_OPENMP=ON 
+    TS_USE_SIMD=ON 
+    TS_ON_HASWELL=ON 
+    TS_DYNAMIC_INSTRUCTION=ON
+
+`mingw32-make`
+
+$\color{red}{报错2.5.1:}$ 
+C:\baidunetdiskdownload\seetaface6\TenniS\src\runtime\importor.cpp:30:31: error: invalid conversion from 'FARPROC {aka long long int (*)()}' to 'void*' [-fpermissive]                                                                                                                                             return GET_FUC_ADDRESS(m_handle, fuc_name.c_str());
+
+![image](https://github.com/user-attachments/assets/2cb585db-f2ff-4e85-afe3-c9fe5c51fa64)
+
+在
+```
+    void* Importor::get_fuc_address(const std::string& fuc_name){
+        if(m_handle == nullptr){
+            TS_LOG_ERROR << "handle is nullptr,please call load() first." << eject;
+        }
+        return GET_FUC_ADDRESS(m_handle, fuc_name.c_str());
+    }
+```
+`GET_FUC_ADDRESS(m_handle, fuc_name.c_str());`前添加`(void*)`
+
+```
+    void* Importor::get_fuc_address(const std::string& fuc_name){
+        if(m_handle == nullptr){
+            TS_LOG_ERROR << "handle is nullptr,please call load() first." << eject;
+        }
+        return (void*)GET_FUC_ADDRESS(m_handle, fuc_name.c_str());
+    }
+```
+
+重新编译
+
+安装
+
+`mingw32-make install`
+
+## 6. 编译**SeetaEyeStateDetector**
+
+编辑CMakeList文件
+![image](https://github.com/user-attachments/assets/4efd445e-1d24-494e-b147-49d829415aa2)
+
+cmake
+
+    PLATFORM=x64
+    CMAKE_BUILD_TYPE=Release
+    CMAKE_INSTALL_PREFIX=D:/nbook/SeetaFace/install
+    ORZ_WITH_OPENSSL=OFF
+    ORZ_ROOT_DIR=D:/nbook/SeetaFace/install/
+    CONFIGURATION=Release
+    SEETA_AUTHORIZE=OFF
+    SEETA_MODEL_ENCRYPT=ON
+​​​​​​​    SeetaAuthorize_dir=D:/nbook/SeetaFace/install/
+    CMAKE_MODULE_PATH=D:/nbook/SeetaFace/install/cmake
+
+点击configure
+
+![image](https://github.com/user-attachments/assets/8cd0db0e-10e8-404b-9a7a-e1fa325ff2f8)
+
+![image](https://github.com/user-attachments/assets/2e262e57-42ed-4876-8f5f-752bbc8431da)
+
+编译、安装
+
 
