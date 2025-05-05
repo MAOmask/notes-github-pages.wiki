@@ -28,7 +28,7 @@
 # 一、环境准备
 命令行输入:
 ```
-sudo aptupdate
+sudo apt update
 sudo apt install build-essential libgl1-mesa-dev gperf libclang-dev flex bison llvm -y
 sudo apt install python -y
 sudo apt install python-dev -y
