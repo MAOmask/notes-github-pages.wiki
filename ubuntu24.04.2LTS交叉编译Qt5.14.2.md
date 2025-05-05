@@ -168,13 +168,13 @@ $\color{red}{问题1}$
 ```#include <limits>```
 
 ## 编译文件
-在build目录下执行`make`命令
+  在build目录下执行`make`命令
 
-$\color{red}{问题2}$：在编译时如果系统内的python为python2或python3时，qt可能识别不到，如图所示。所以需要创建软连接。
+  $\color{red}{问题2}$：在编译时如果系统内的python为python2或python3时，qt可能识别不到，如图所示。所以需要创建软连接。
 
 ![图片](https://github.com/user-attachments/assets/15701d88-109d-4a32-b630-1d004bb1e370)
 
-在命令行输入以下命令即可解决：
+  在命令行输入以下命令即可解决：
 
 python3:
 ```
@@ -184,9 +184,15 @@ python2:
 ```
 sudo ln -s /usr/bin/python2 /usr/bin/python
 ```
-验证:  `python --version`
+  验证:  `python --version`
 
 ![图片](https://github.com/user-attachments/assets/ec24c03a-be82-4ba8-aefe-dfa590bed18e)
+
+  $\color{red}{问题3}$: 在编译时可能会出现语法问题如下图：
+
+![图片](https://github.com/user-attachments/assets/fd42ec57-660b-4a5a-a6ba-5fb666a0b857)
+
+这是由于在编译qtwebengine模块时，qt使用的是python2.7版本，但是系统使用的python3,我是直接跳过这个模块了，不知道怎么解决。
 
 ## 安装文件
 在build目录下执行`make install`命令
