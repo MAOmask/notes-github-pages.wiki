@@ -37,6 +37,8 @@ sudo apt install python-pip -y
 #注意，一些较新的系统可能没有这几个包，需要修改为：
 sudo apt install python2 -y
 sudo apt install python2-dev -y
+sudo apt install python2-pip -y
+或
 sudo apt install python3 -y
 sudo apt install python3-dev -y
 sudo apt install python3-pip -y
