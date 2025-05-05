@@ -168,10 +168,28 @@ $\color{red}{问题1}$
 ```#include <limits>```
 
 ## 编译文件
-在build目录下执行```make```
+在build目录下执行`make`命令
+
+$\color{red}{问题2}$：在编译时如果系统内的python为python2或python3时，qt可能识别不到，如图所示。所以需要创建软连接。
+
+![图片](https://github.com/user-attachments/assets/15701d88-109d-4a32-b630-1d004bb1e370)
+
+在命令行输入以下命令即可解决：
+
+python3:
+```
+sudo ln -s /usr/bin/python3 /usr/bin/python
+```
+python2:
+```
+sudo ln -s /usr/bin/python2 /usr/bin/python
+```
+验证:  `python --version`
+
+![图片](https://github.com/user-attachments/assets/ec24c03a-be82-4ba8-aefe-dfa590bed18e)
 
 ## 安装文件
-在build目录下执行```make install```
+在build目录下执行`make install`命令
 
 $\color{red}{在编译和安装时可能会多次出现问题1}$
 
