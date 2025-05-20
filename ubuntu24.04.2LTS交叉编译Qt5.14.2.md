@@ -200,3 +200,10 @@ sudo ln -s /usr/bin/python2 /usr/bin/python
 $\color{red}{在编译和安装时可能会多次出现问题1}$
 
 # 结束
+
+使用qmake命令编译项目后，使用make命令可能会出现这个报错：
+Parse error at "std" 
+
+![图片](https://github.com/user-attachments/assets/8dd9aa40-9f41-4f6c-a172-60d4d9eaa237)
+
+临时解决办法：在qmake后，删除.qmake.stash文件再执行make命令，具体原因不知道
