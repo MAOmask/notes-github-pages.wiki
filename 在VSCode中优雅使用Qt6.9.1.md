@@ -18,11 +18,11 @@ https://www.cnblogs.com/wm9-/p/17961966
 
 ## 2.个人组件配置：
 
-<img width="1650" height="1080" alt="image" src="https://github.com/user-attachments/assets/08ae6c89-8597-4c66-b7f0-b58348386c0f" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/08ae6c89-8597-4c66-b7f0-b58348386c0f" />
 
-<img width="1650" height="967" alt="image" src="https://github.com/user-attachments/assets/eb8ba6be-d34b-4ba7-a053-b3f74a6f83aa" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/eb8ba6be-d34b-4ba7-a053-b3f74a6f83aa" />
 
-<img width="1650" height="1080" alt="image" src="https://github.com/user-attachments/assets/c460b640-225b-472a-b3e2-50f771a81a48" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c460b640-225b-472a-b3e2-50f771a81a48" />
 
 
 # 二、配置相关环境变量
@@ -64,7 +64,7 @@ where qmake
 QtConfigure
 ```
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/f7799d72-97d6-4d04-857e-1a9139d771b9" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/f7799d72-97d6-4d04-857e-1a9139d771b9" />
 
 点击`New Project`，输入项目名称
 
@@ -84,7 +84,7 @@ QtConfigure
 
 文件已经生成了
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/0a2c85ce-cce2-412d-995e-82344f4e679e" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/0a2c85ce-cce2-412d-995e-82344f4e679e" />
 
 ## 2.CMake build
 
@@ -101,7 +101,7 @@ CMake:Configure
 **方法二、**
 或者输入CMake后选择查看，并按照如下步骤：
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/af1c3532-8bb3-403a-9d7a-ecf8cc81e946" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/af1c3532-8bb3-403a-9d7a-ecf8cc81e946" />
 
 ### (2).选择对应GCC
 
@@ -123,12 +123,12 @@ CMake:Configure
 
 修改一下CMakeLists.txt
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/8e2d332c-557f-476b-9481-2d3539ad5395" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/8e2d332c-557f-476b-9481-2d3539ad5395" />
 
 再次进行**2.CMake Build**或者直接点击左下角QtBuild
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/dda45a3c-7076-4e7f-b067-23a14f403c38" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/dda45a3c-7076-4e7f-b067-23a14f403c38" />
 
 成功拉！！！可喜可贺！可喜可贺！🎉🎉🎉
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ddfa3e13-2af1-4105-92ef-f5cc9089134a" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/ddfa3e13-2af1-4105-92ef-f5cc9089134a" />
