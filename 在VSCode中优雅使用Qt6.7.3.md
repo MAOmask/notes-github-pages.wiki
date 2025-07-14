@@ -2,7 +2,7 @@
 
 ```
 环境工具：
-Qt 6.9.1
+Qt 6.7.3
 VSCode 1.98.1
 ```
 
@@ -11,18 +11,18 @@ VSCode 1.98.1
 https://www.cnblogs.com/wm9-/p/17961966
 ```
 
-# 一、下载Qt6.9.1
+# 一、下载Qt
 
 ## 1.下载链接：
 [qt-online-installer-windows-x64-4.10.0.exe](https://d13lb3tujbc8s0.cloudfront.net/onlineinstallers/qt-online-installer-windows-x64-4.10.0.exe)
 
 ## 2.个人组件配置：
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/08ae6c89-8597-4c66-b7f0-b58348386c0f" />
+<img width="908" height="650" alt="image" src="https://github.com/user-attachments/assets/d13c20fd-dbd5-486e-8906-5d5dade945cc" />
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/eb8ba6be-d34b-4ba7-a053-b3f74a6f83aa" />
+<img width="921" height="654" alt="image" src="https://github.com/user-attachments/assets/60dbb284-1f30-40ef-b0a2-6fe2f8e7b090" />
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c460b640-225b-472a-b3e2-50f771a81a48" />
+<img width="904" height="643" alt="image" src="https://github.com/user-attachments/assets/8e815912-1004-490b-8e5a-0ae647220230" />
 
 
 # 二、配置相关环境变量
