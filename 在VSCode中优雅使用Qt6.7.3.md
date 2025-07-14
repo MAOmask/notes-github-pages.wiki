@@ -26,10 +26,12 @@ https://www.cnblogs.com/wm9-/p/17961966
 # 二、配置相关环境变量
 
 ## 1.Qt6主目录设置：
-<img width="837" height="178" alt="image" src="https://github.com/user-attachments/assets/997e3878-085c-4a1b-8c20-88fc4c7c3334" />
+
+<img width="837" height="178" alt="image" src="https://github.com/user-attachments/assets/21759bd6-058c-4cc6-9137-e6e37a5ea80b" />
 
 ## 2.相关的环境变量配置：
-<img width="354" height="96" alt="image" src="https://github.com/user-attachments/assets/95c162e2-b7c1-413e-8a22-c10d6a2ed5a8" />
+
+<img width="479" height="98" alt="image" src="https://github.com/user-attachments/assets/b9014c26-c31c-4fe6-ba33-8a13f8db83fd" />
 
 ## 3.验证命令：
 ```
@@ -38,7 +40,7 @@ where cmake
 where qmake
 ```
 
-<img width="566" height="422" alt="image" src="https://github.com/user-attachments/assets/13debc1b-0f81-44ca-878d-d29a9dcbb14e" />
+<img width="569" height="424" alt="image" src="https://github.com/user-attachments/assets/45c9740c-faa5-4946-918a-ec0a773b643d" />
 
 # 三、VSCode插件准备
 
@@ -47,10 +49,12 @@ where qmake
 
 ## 2.插件配置
 ### (1).QtConfigure
-<img width="1132" height="432" alt="image" src="https://github.com/user-attachments/assets/dc0151f3-a7a1-4281-858e-5d9debe38049" />
+
+<img width="876" height="578" alt="image" src="https://github.com/user-attachments/assets/79dd63c9-c312-4cf6-ab13-2ddc944d24f0" />
 
 ### (2).CMake Tools
-<img width="547" height="117" alt="image" src="https://github.com/user-attachments/assets/6f7e7d7a-21a0-4ff7-9b23-0f0d80fc2503" />
+
+<img width="910" height="571" alt="image" src="https://github.com/user-attachments/assets/44a19119-9abc-4874-97bb-178d09414eba" />
 
 # 四、开始操作!
 
@@ -62,15 +66,15 @@ where qmake
 QtConfigure
 ```
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/f7799d72-97d6-4d04-857e-1a9139d771b9" />
+<img width="722" height="175" alt="image" src="https://github.com/user-attachments/assets/759119e2-1b23-49ef-b6c0-c198a15648f5" />
 
 点击`New Project`，输入项目名称
 
-<img width="755" height="112" alt="image" src="https://github.com/user-attachments/assets/cc2ae56f-070a-4d1f-95c0-8cd24298da0d" />
+<img width="733" height="113" alt="image" src="https://github.com/user-attachments/assets/b28bfdda-62c9-4dde-8e33-452a9aa140e4" />
 
 选择mingw_64
 
-<img width="750" height="172" alt="image" src="https://github.com/user-attachments/assets/cb5d92b4-f3e2-4d70-b2ba-6c994eac3448" />
+<img width="747" height="133" alt="image" src="https://github.com/user-attachments/assets/ca7b81bd-8c1e-47d4-ae18-a379b1f81455" />
 
 选择`CMake`
 
@@ -82,7 +86,7 @@ QtConfigure
 
 文件已经生成了
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/0a2c85ce-cce2-412d-995e-82344f4e679e" />
+<img width="307" height="372" alt="image" src="https://github.com/user-attachments/assets/e83ed004-62c1-4fd5-9361-781ee8b2d154" />
 
 ## 2.CMake build
 
@@ -105,7 +109,7 @@ CMake:Configure
 
 如果没找到，可以先扫描再选择：
 
-<img width="891" height="474" alt="image" src="https://github.com/user-attachments/assets/cc02cb55-4e7d-4d52-b45f-7423e37eb664" />
+<img width="1341" height="432" alt="image" src="https://github.com/user-attachments/assets/0352e1b1-9d9b-43f4-ac58-f77c2983b14c" />
 
 ## 3. 错误处理
 
@@ -127,6 +131,10 @@ CMake:Configure
 
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/dda45a3c-7076-4e7f-b067-23a14f403c38" />
 
+没有QtBuild的点击这个运行也行
+
+<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/39adece7-daf6-46b9-ba17-7e43e732ae22" />
+
 成功拉！！！可喜可贺！可喜可贺！🎉🎉🎉
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/ddfa3e13-2af1-4105-92ef-f5cc9089134a" />
+<img width="1467" height="958" alt="image" src="https://github.com/user-attachments/assets/313fa049-05fb-45be-a456-07522430106e" />
