@@ -18,11 +18,9 @@ https://www.cnblogs.com/wm9-/p/17961966
 
 ## 2.个人组件配置：
 
-<img width="908" height="650" alt="image" src="https://github.com/user-attachments/assets/d13c20fd-dbd5-486e-8906-5d5dade945cc" />
+<img width="356" height="692" alt="image" src="https://github.com/user-attachments/assets/a60b5665-a1ac-4115-8a3c-b32d4364d2a0" />
 
-<img width="921" height="654" alt="image" src="https://github.com/user-attachments/assets/60dbb284-1f30-40ef-b0a2-6fe2f8e7b090" />
-
-<img width="904" height="643" alt="image" src="https://github.com/user-attachments/assets/8e815912-1004-490b-8e5a-0ae647220230" />
+<img width="313" height="752" alt="image" src="https://github.com/user-attachments/assets/ee6f446e-b64f-4c53-83ba-61b78f386e2f" />
 
 
 # 二、配置相关环境变量
