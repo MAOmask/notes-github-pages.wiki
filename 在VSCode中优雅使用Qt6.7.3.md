@@ -82,7 +82,7 @@ QtConfigure
 
 <img width="733" height="113" alt="image" src="https://github.com/user-attachments/assets/b28bfdda-62c9-4dde-8e33-452a9aa140e4" />
 
-选择mingw_64
+选择mingw_64或者你想用msvc2019_64, 那就选择对应的kit套件
 
 <img width="747" height="133" alt="image" src="https://github.com/user-attachments/assets/ca7b81bd-8c1e-47d4-ae18-a379b1f81455" />
 
@@ -118,11 +118,12 @@ CMake:Configure
 ### (2).选择对应GCC
 
 如果没找到，可以先扫描再选择：
-**mingw_64:**
+
+### **mingw_64:**
 
 <img width="1341" height="432" alt="image" src="https://github.com/user-attachments/assets/0352e1b1-9d9b-43f4-ac58-f77c2983b14c" />
 
-**msvc_2019:**
+### **msvc2019_64:**
 
 <img width="1367" height="582" alt="image" src="https://github.com/user-attachments/assets/719ead3b-1962-4442-99ba-9e6bdbd231da" />
 
