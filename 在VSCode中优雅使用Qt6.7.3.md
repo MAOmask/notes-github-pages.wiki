@@ -53,13 +53,14 @@ where qmake
 ### (1).QtConfigure
 
 如果要使用msvc的Kit套件，则使用对应路径。
-**mingw_64:**
+
+### **mingw_64:**
 
 <img width="876" height="578" alt="image" src="https://github.com/user-attachments/assets/79dd63c9-c312-4cf6-ab13-2ddc944d24f0" />
 
-**msvc_2019:**
+### **msvc2019_64:**
 
-<img width="807" height="423" alt="image" src="https://github.com/user-attachments/assets/58f87411-29d7-4c21-9bbf-3ce1b993c1aa" />
+<img width="802" height="433" alt="image" src="https://github.com/user-attachments/assets/2df8d7ed-e4ce-47cb-a481-9a3e79a26c9e" />
 
 ### (2).CMake Tools
 
