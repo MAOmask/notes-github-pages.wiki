@@ -18,9 +18,11 @@ https://www.cnblogs.com/wm9-/p/17961966
 
 ## 2.个人组件配置：
 
-<img width="356" height="692" alt="image" src="https://github.com/user-attachments/assets/a60b5665-a1ac-4115-8a3c-b32d4364d2a0" />
+**推荐勾选上msvc，如果有需要QtWebEngineWidget的需求的话**
 
-<img width="313" height="752" alt="image" src="https://github.com/user-attachments/assets/ee6f446e-b64f-4c53-83ba-61b78f386e2f" />
+<img width="831" height="743" alt="image" src="https://github.com/user-attachments/assets/4ded828b-e43a-4508-8a95-8a6ca7889f81" />
+
+<img width="839" height="778" alt="image" src="https://github.com/user-attachments/assets/0bf88586-ca60-4192-9449-9278da479120" />
 
 
 # 二、配置相关环境变量
@@ -31,7 +33,7 @@ https://www.cnblogs.com/wm9-/p/17961966
 
 ## 2.相关的环境变量配置：
 
-<img width="479" height="98" alt="image" src="https://github.com/user-attachments/assets/b9014c26-c31c-4fe6-ba33-8a13f8db83fd" />
+<img width="479" height="143" alt="image" src="https://github.com/user-attachments/assets/d8dac377-9986-4712-bfe7-c7eeeb6c5740" />
 
 ## 3.验证命令：
 ```
@@ -50,7 +52,14 @@ where qmake
 ## 2.插件配置
 ### (1).QtConfigure
 
+如果要使用msvc的Kit套件，则使用对应路径。
+**mingw_64:**
+
 <img width="876" height="578" alt="image" src="https://github.com/user-attachments/assets/79dd63c9-c312-4cf6-ab13-2ddc944d24f0" />
+
+**msvc_2019:**
+
+<img width="807" height="423" alt="image" src="https://github.com/user-attachments/assets/58f87411-29d7-4c21-9bbf-3ce1b993c1aa" />
 
 ### (2).CMake Tools
 
@@ -108,8 +117,13 @@ CMake:Configure
 ### (2).选择对应GCC
 
 如果没找到，可以先扫描再选择：
+**mingw_64:**
 
 <img width="1341" height="432" alt="image" src="https://github.com/user-attachments/assets/0352e1b1-9d9b-43f4-ac58-f77c2983b14c" />
+
+**msvc_2019:**
+
+<img width="1367" height="582" alt="image" src="https://github.com/user-attachments/assets/719ead3b-1962-4442-99ba-9e6bdbd231da" />
 
 ## 3. 错误处理
 
