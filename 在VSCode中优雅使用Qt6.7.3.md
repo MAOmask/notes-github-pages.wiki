@@ -16,7 +16,10 @@ https://www.cnblogs.com/wm9-/p/17961966
 # 一、下载Qt
 
 ## 1.下载链接：
+
 [qt-online-installer-windows-x64-4.10.0.exe](https://d13lb3tujbc8s0.cloudfront.net/onlineinstallers/qt-online-installer-windows-x64-4.10.0.exe)
+
+官网在线链接：https://www.qt.io/download-qt-installer-oss
 
 ## 2.个人组件配置：
 
