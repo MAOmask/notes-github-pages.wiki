@@ -170,7 +170,8 @@ CMake:Configure
 
 <img width="1475" height="701" alt="image" src="https://github.com/user-attachments/assets/012c1fc4-2d60-4c7a-9be0-cdf84cc6913d" />
 
-现在你可以使用ctrl+鼠标左键点击Qt内的函数并直接导航进去查看了。
+
+现在你可以使用**ctrl+鼠标左键**点击Qt内的函数并直接导航进去查看了。
 
 ![示例](https://github.com/user-attachments/assets/59897db6-05b8-4e07-b01e-f5b5cb70ca65)
 
