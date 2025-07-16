@@ -159,3 +159,18 @@ CMake:Configure
 成功拉！！！可喜可贺！可喜可贺！🎉🎉🎉
 
 <img width="1467" height="958" alt="image" src="https://github.com/user-attachments/assets/313fa049-05fb-45be-a456-07522430106e" />
+
+# 五、扩展内容
+
+安装VSCode插件：
+
+<img width="332" height="89" alt="image" src="https://github.com/user-attachments/assets/1d309156-38b6-4cb3-8fad-4227d9480b04" />
+
+配置Qt Core：
+
+<img width="1475" height="701" alt="image" src="https://github.com/user-attachments/assets/012c1fc4-2d60-4c7a-9be0-cdf84cc6913d" />
+
+现在你可以使用ctrl+鼠标左键点击Qt内的函数并直接导航进去查看了。
+
+![示例](https://github.com/user-attachments/assets/59897db6-05b8-4e07-b01e-f5b5cb70ca65)
+
