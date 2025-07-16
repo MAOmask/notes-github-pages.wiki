@@ -154,11 +154,11 @@ CMake:Configure
 
 没有QtBuild的点击这个运行也行
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/39adece7-daf6-46b9-ba17-7e43e732ae22" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/39adece7-daf6-46b9-ba17-7e43e732ae22" />
 
 成功拉！！！可喜可贺！可喜可贺！🎉🎉🎉
 
-<img width="1467" height="958" alt="image" src="https://github.com/user-attachments/assets/313fa049-05fb-45be-a456-07522430106e" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/313fa049-05fb-45be-a456-07522430106e" />
 
 # 五、扩展内容
 
@@ -168,7 +168,7 @@ CMake:Configure
 
 配置Qt Core：
 
-<img width="1475" height="701" alt="image" src="https://github.com/user-attachments/assets/012c1fc4-2d60-4c7a-9be0-cdf84cc6913d" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/012c1fc4-2d60-4c7a-9be0-cdf84cc6913d" />
 
 
 现在你可以使用**ctrl+鼠标左键**点击Qt内的函数并直接导航进去查看了。
