@@ -148,3 +148,17 @@ Set-PSReadlineKeyHandler -Key Ctrl+p -Function HistorySearchBackward
 重启PowerShell, 成功了
 
 <img width="908" height="536" alt="image" src="https://github.com/user-attachments/assets/18005405-0a9e-4760-bb14-598cd4878de2" />
+
+# 四、扩展
+
+## 1. 给VSCode添加对应字体防止乱码
+
+复制字体名称
+
+<img width="928" height="645" alt="image" src="https://github.com/user-attachments/assets/5e1d122b-5c28-435a-9a15-659f70a8c9ad" />
+
+快捷键`ctrl+,`打开设置, 输入`Font Family`, 将字体名称复制进去
+
+<img width="896" height="700" alt="image" src="https://github.com/user-attachments/assets/c1893875-a63e-46de-a1a5-f31241c8c508" />
+
+这样VSCode终端就不会出现字体乱码
