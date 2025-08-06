@@ -164,3 +164,11 @@ Set-PSReadlineKeyHandler -Key Ctrl+p -Function HistorySearchBackward
 <img width="896" height="700" alt="image" src="https://github.com/user-attachments/assets/c1893875-a63e-46de-a1a5-f31241c8c508" />
 
 这样VSCode终端就不会出现字体乱码
+
+## 2. 安装gsudo
+
+使用gsudo即可直接在任意终端使用管理员权限
+
+```
+winget install gsudo 
+```
