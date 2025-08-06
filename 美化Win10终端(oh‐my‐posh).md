@@ -96,7 +96,7 @@ new-item -type file -path $profile -force
 
 <img width="750" height="181" alt="image" src="https://github.com/user-attachments/assets/1e4dd153-80c8-4cd3-8c60-66db94010c7a" />
 
-在https://ohmyposh.dev/docs/themes选择想要的主题, 然后在$Profile里配置, 详细配置如下(**记得保存**):
+在https://ohmyposh.dev/docs/themes 选择想要的主题, 然后在$Profile里配置, 详细配置如下(**记得保存**):
 
 ```
 
