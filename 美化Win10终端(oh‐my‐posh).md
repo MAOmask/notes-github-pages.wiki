@@ -14,6 +14,8 @@ $host
 
 使用`winget search Microsoft.PowerShell`可查看PowerShell最新版本
 
+> 没有winget的可以使用`Add-AppxPackage -RegisterByFamilyName -MainPackage Microsoft.DesktopAppInstaller_8wekyb3d8bbwe`此命令安装
+
 <img width="765" height="130" alt="image" src="https://github.com/user-attachments/assets/caae6efb-6fb7-44d8-bc78-d9420735699f" />
 
 使用 id 参数安装 PowerShell 或 PowerShell 预览版
