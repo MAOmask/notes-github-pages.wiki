@@ -1,0 +1,78 @@
+# 一、配置git用户信息
+
+```
+git config user.name "你的用户名"
+git config user.email "你的邮箱@example.com"
+```
+
+# 二、解决 GPG 签名问题(如果有)
+
+```
+# 禁用各种签名功能
+git config --global commit.gpgsign false
+git config --global tag.gpgsign false
+git config --global push.gpgsign false
+
+# 在 VSCode 中禁用 Git 签名功能
+# 在设置中搜索 "git gpg" 并取消勾选 "Git: Enable Commit Signing"
+```
+
+<img width="378" height="89" alt="image" src="https://github.com/user-attachments/assets/d8bceebe-0ca1-4d1a-8093-e723fdc648af" />
+
+# 三、设置 SSH 密钥认证
+
+> 生成 SSH 密钥
+
+```
+ssh-keygen -t ed25519 -C "你的邮箱@example.com"
+```
+
+> 启动 ssh-agent 并添加密钥
+
+```
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+```
+
+> 复制公钥并添加到 GitHub
+
+```
+cat ~/.ssh/id_ed25519.pub
+```
+
+> 进入 https://github.com/settings/keys 设置界面添加ssh秘钥
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/6e1f7501-2fd0-4942-8414-84ab100106af" />
+
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/33525ee0-d7fd-4521-b8fe-cd142aa4ecfa" />
+
+> 测试 SSH 连接
+
+```
+ssh -T git@github.com
+```
+
+# 四、更改远程仓库 URL 为 SSH 方式
+
+> 查看当前远程仓库
+
+```
+git remote -v
+```
+
+<img width="606" height="71" alt="image" src="https://github.com/user-attachments/assets/9862110e-86e9-40b8-b4b2-9df8eb878a30" />
+
+> 将 HTTPS URL 改为 SSH URL
+
+```
+git remote set-url origin git@github.com:用户名/仓库名.git
+```
+
+> 例子
+
+```
+git remote set-url origin git@github.com:MAOmask/Demo.git
+```
+
+# 五、结束
