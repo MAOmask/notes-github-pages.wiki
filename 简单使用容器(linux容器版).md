@@ -1,10 +1,26 @@
+## 当前环境:
+
+```
+系统: Win10 22H2
+WSL2
+```
+
 # 一、下载并安装容器
 
-## 1. 下载
+## 1. 环境配置
+
+**安装/更新WSL**:
+
+```
+wsl --install
+wsl --update
+```
+
+## 2. 下载容器
 
 在 https://www.docker.com/products/docker-desktop/ 中下载Docker Desktop
 
-## 2. 安装
+## 3. 安装
 
 
 <img width="589" height="472" alt="image" src="https://github.com/user-attachments/assets/779d3b5a-da6a-45ac-a2c9-e947ae330aae" />
@@ -26,6 +42,22 @@
 
 ch出现这个表示运行成功，默认是linux容器
 
+## 可能的问题:
+
+<img width="750" height="625" alt="image" src="https://github.com/user-attachments/assets/877d0a0e-239b-46a2-aa8c-8fb4291face0" />
+
+
+选择"Star service"
+
+<img width="750" height="625" alt="image" src="https://github.com/user-attachments/assets/2f59ffa1-ab1d-417c-98fb-a50c58d5a89f" />
+
+在PowelShell命令行输入
+
+```
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V, Containers -All
+```
+
+完成后重启容器。
 
 # 三、配置容器(连接外网)
 
