@@ -105,3 +105,6 @@ Dev Containers: Rebuild and Reopen in Container
 
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/758404f1-4381-4491-8cd6-a039ad22754e" />
 
+---
+
+# 别尝试使用Windows容器连接外网，我已经试过无数办法了，会变得不幸。
