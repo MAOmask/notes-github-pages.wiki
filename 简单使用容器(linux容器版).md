@@ -44,11 +44,13 @@ ch出现这个表示运行成功，默认是linux容器
 
 ## 可能的问题:
 
+### 1. 服务未启动
 <img width="750" height="625" alt="image" src="https://github.com/user-attachments/assets/877d0a0e-239b-46a2-aa8c-8fb4291face0" />
 
 
 选择"Star service"
 
+### 2. 容器功能已禁用
 <img width="750" height="625" alt="image" src="https://github.com/user-attachments/assets/2f59ffa1-ab1d-417c-98fb-a50c58d5a89f" />
 
 在PowelShell命令行输入
@@ -58,6 +60,29 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V, Containers
 ```
 
 完成后重启容器。
+
+### 3. Docker Desktop 无法与 Windows ubuntu通讯
+
+
+<img width="750" height="625" alt="image" src="https://github.com/user-attachments/assets/7806363b-0ff0-4e4f-8758-1c73679078b1" />
+
+
+重启wsl服务
+
+```
+wsl --shutdown
+wsl -d Ubuntu
+```
+
+验证是否开启
+
+```
+wsl -l -v --all
+```
+
+<img width="530" height="103" alt="image" src="https://github.com/user-attachments/assets/bb7d9d5a-1fe6-453e-82f2-b320ad72241e" />
+
+重启Docker Desktop
 
 # 三、配置容器(连接外网)
 
