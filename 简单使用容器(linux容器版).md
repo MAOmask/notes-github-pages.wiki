@@ -40,8 +40,9 @@ Get-AppxService *WindowsStore* | Restart-Service
 
 选择选项点击"OK"。
 
+如果第一次装要重启
 
-<img width="589" height="472" alt="image" src="https://github.com/user-attachments/assets/3a5f7e22-8947-4a15-adcd-36d19a5f2f10" />
+<img width="884" height="612" alt="image" src="https://github.com/user-attachments/assets/dc3f08d2-ab52-4416-9f4b-ee43c89cabec" />
 
 
 安装完成
