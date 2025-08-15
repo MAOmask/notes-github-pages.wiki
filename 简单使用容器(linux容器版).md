@@ -87,16 +87,25 @@ wsl -l -v --all
 # 三、配置容器(连接外网)
 
 
-**让部署的容器使用主机网络**：
+## 1. 解决防火墙问题
+
+输入以下命令在Powershell中:
+
+```
+New-NetFirewallRule -DisplayName "Allow Docker to Proxy" -Direction Inbound -Protocol TCP -LocalPort 7897 -RemoteAddress 172.16.0.0/12 -Action Allow
+```
+
+## 2. 让部署的容器使用主机网络
 
 
 <img width="1032" height="906" alt="image" src="https://github.com/user-attachments/assets/2648664c-1b9c-4c82-b216-151a211d543d" />
 
 
-**使用代理拉取镜像**:
+## 3. 使用代理拉取镜像:
 
 
 <img width="1032" height="906" alt="image" src="https://github.com/user-attachments/assets/cf36acc9-3147-4239-99e2-0c961e2f5063" />
+
 
 # 四、使用容器(以ubuntu22.04为例)
 
