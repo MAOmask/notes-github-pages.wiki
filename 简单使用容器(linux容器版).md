@@ -182,6 +182,19 @@ Dev Containers: Rebuild and Reopen in Container
 
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/758404f1-4381-4491-8cd6-a039ad22754e" />
 
+
+**可能的问题** ：
+
+<img width="919" height="413" alt="image" src="https://github.com/user-attachments/assets/47685227-7694-433b-a5a8-031f46511776" />
+
+如果失败了，请重启wsl
+
+```
+wsl --shutdown
+```
+
+并且重装Dev Container插件
+
 ---
 
 # 别尝试使用Windows容器连接外网，我已经试过无数办法了，会变得不幸。
