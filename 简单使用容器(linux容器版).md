@@ -16,10 +16,16 @@ wsl --install
 wsl --update
 ```
 
-如果进度一直卡在0%，尝试使用代理并强制通过外网下载。(十有八九又是微软商店出问题了)
+如果进度一直卡在0%，尝试使用代理并强制通过外网下载。(十有八九又是微软商店出问题了) **推荐**
 
 ```
 wsl --update --web-download
+```
+
+或者重启微软商店
+
+```
+Get-AppxService *WindowsStore* | Restart-Service
 ```
 
 ## 2. 下载容器
