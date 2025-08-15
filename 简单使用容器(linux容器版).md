@@ -163,10 +163,8 @@ Dev Containers: Rebuild and Reopen in Container
 
 <img width="752" height="111" alt="image" src="https://github.com/user-attachments/assets/50488b80-5a1d-486b-b67b-9697b6302d48" />
 
-# 五、结束
 
-
-成功了，并且能够连接外网。
+## 成功了，并且能够连接外网。
 
 
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/758404f1-4381-4491-8cd6-a039ad22754e" />
@@ -174,3 +172,28 @@ Dev Containers: Rebuild and Reopen in Container
 ---
 
 # 别尝试使用Windows容器连接外网，我已经试过无数办法了，会变得不幸。
+
+
+# 六、卸载Docker
+
+可参考官方文档 https://docs.docker.com/desktop/uninstall/
+
+这里直接照搬了：
+
+**从 GUI**
+
+1. 从 Windows开始菜单中，选择设置>应用>应用和功能。
+2. 从“应用和功能”列表中选择“Docker Desktop”，然后选择“卸载”。
+3. 选择“卸载”以确认您的选择。
+
+卸载 Docker Desktop 后，可能会残留一些文件，您可以手动删除它们。这些文件包括：
+
+```
+C:\ProgramData\Docker
+C:\ProgramData\DockerDesktop
+C:\Program Files\Docker
+C:\Users\<your user name>\AppData\Local\Docker
+C:\Users\<your user name>\AppData\Roaming\Docker
+C:\Users\<your user name>\AppData\Roaming\Docker Desktop
+C:\Users\<your user name>\.docker
+```
