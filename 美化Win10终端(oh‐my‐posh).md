@@ -105,7 +105,7 @@ new-item -type file -path $profile -force
 ```
 
 # 主题("$env:POSH_THEMES_PATH/主题名.omp.json")
-oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH/illusi0n.omp.json" | Invoke-Expression
+oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH/space.omp.json" | Invoke-Expression
 
 # profile 文件中添加
  
