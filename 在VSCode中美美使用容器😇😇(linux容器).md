@@ -185,6 +185,8 @@ Dev Containers: Rebuild and Reopen in Container
 
 ## **可能的问题** ：
 
+### 1. build失败
+
 <img width="919" height="413" alt="image" src="https://github.com/user-attachments/assets/47685227-7694-433b-a5a8-031f46511776" />
 
 如果失败了，请重启wsl
@@ -194,6 +196,23 @@ wsl --shutdown
 ```
 
 并且重装Dev Container插件
+
+### 2. 在容器中apt无法访问外网
+
+在容器中输入以下命令:
+
+```
+# 创建或编辑 apt 配置文件
+sudo nano /etc/apt/apt.conf.d/proxy.conf
+
+# 添加以下内容（根据你的代理地址修改）：
+Acquire::http::Proxy "http://host.docker.internal:代理端口";
+Acquire::https::Proxy "http://host.docker.internal:代理端口";
+
+# 保存后执行：
+sudo apt update
+```
+
 
 ---
 
