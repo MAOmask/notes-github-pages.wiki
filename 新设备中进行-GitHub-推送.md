@@ -55,6 +55,8 @@ ssh -T git@github.com
 
 # 四、更改远程仓库 URL 为 SSH 方式
 
+## 方法一、
+
 > 查看当前远程仓库
 
 ```
@@ -74,5 +76,13 @@ git remote set-url origin git@github.com:用户名/仓库名.git
 ```
 git remote set-url origin git@github.com:MAOmask/Demo.git
 ```
+
+## 方法二、
+
+直接在VSCode中点击这个按钮
+
+<img width="371" height="342" alt="image" src="https://github.com/user-attachments/assets/9b5c34ff-dc8b-453c-9a6b-bc72ba4e9567" />
+
+
 
 # 五、结束
