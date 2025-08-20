@@ -217,9 +217,15 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 
 <img width="518" height="87" alt="image" src="https://github.com/user-attachments/assets/4404b890-9eb3-4665-aaad-5808b31e7e07" />
 
-成功了
+进入工作区
 
-<img width="1150" height="869" alt="image" src="https://github.com/user-attachments/assets/01e63c6d-b624-4765-9487-63e5ae13f8ec" />
+<img width="1073" height="493" alt="image" src="https://github.com/user-attachments/assets/6be322ef-31ce-40aa-94d0-0284feb4814e" />
+
+进入工作区还要再输入一次密码
+
+输入成功后，成功进入docker环境下的工作区了，可喜可贺可喜可贺🎉🎉🎉
+
+<img width="1500" height="1000" alt="image" src="https://github.com/user-attachments/assets/008ba56b-fb88-4e26-978f-66f5e4fd07d9" />
 
 
 ## **可能的问题** ：
