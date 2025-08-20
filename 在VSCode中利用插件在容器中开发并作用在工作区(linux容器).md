@@ -205,7 +205,7 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 
 ## 3. 使用ssh远程连接主机
 
-<img width="337" height="318" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
 
 <img width="749" height="122" alt="image" src="https://github.com/user-attachments/assets/8fcdc804-43e1-4694-b5b8-ba4b7565d3e7" />
 
