@@ -207,7 +207,7 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
 
-使用以下命令来连接, 注意更改对应端口号, 这里以`2222`示例
+使用以下命令来连接, 注意**更改对应端口号**为**运行容器的端口号**, 这里以`2222`示例
 
 ```
 ssh root@localhost -p 2222
