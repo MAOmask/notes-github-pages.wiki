@@ -120,16 +120,10 @@ New-NetFirewallRule -DisplayName "Allow Docker to Proxy" -Direction Inbound -Pro
 <img width="1032" height="906" alt="image" src="https://github.com/user-attachments/assets/cf36acc9-3147-4239-99e2-0c961e2f5063" />
 
 
-# 四、使用容器(以ubuntu22.04为例)
+# 四、使用容器并将其作用在IDE工作区(以ubuntu22.04为例)
 
 
-打开VSCode下载这两个插件:
-
-
-<img width="437" height="195" alt="image" src="https://github.com/user-attachments/assets/38670931-1a8a-4c83-a8df-0cb664923409" />
-
-
-新建`Dockerfile`文件:
+## 新建`Dockerfile`文件:
 
 ```
 FROM ubuntu:22.04
@@ -152,12 +146,81 @@ RUN apt-get update && apt-get install -y \
     software-properties-common \
     apt-transport-https \
     curl \
+    openssh-server \
     build-essential \
+    vim \
+    git \
     && rm -rf /var/lib/apt/lists/*
 
-# 默认命令
-CMD ["/bin/bash"]
+# 配置SSH服务
+RUN mkdir /var/run/sshd && \
+    echo 'PermitRootLogin yes' >> /etc/ssh/sshd_config && \
+    echo 'PasswordAuthentication yes' >> /etc/ssh/sshd_config && \
+    ssh-keygen -A
+
+# 设置root密码
+RUN echo 'root:1212' | chpasswd
+
+# 创建developer用户并设置密码
+RUN useradd -m developer && echo 'developer:developer' | chpasswd
+
+# 为developer用户添加sudo权限
+RUN usermod -aG sudo developer
+
+# 暴露SSH端口
+EXPOSE 22
+
+# 配置工作区
+WORKDIR /app
+
+# 启动SSH服务的命令
+CMD ["/usr/sbin/sshd", "-D"]
 ```
+
+打开IDE插件商店中下载这两个插件:
+
+<img width="437" height="195" alt="image" src="https://github.com/user-attachments/assets/38670931-1a8a-4c83-a8df-0cb664923409" />
+
+## 方法一、(兼容性最高，可以在TRAE/Cursor/VSCode中使用)
+
+### 1. 在命令行中输入以下内容来构建镜像。
+
+```
+docker build -t trae-dev-env-test .
+```
+
+其中`trae-dev-env-test`是镜像名，可以任意设置。
+
+### 2. 在命令行中输入以下内容来使用镜像运行容器
+
+```
+docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test:/app trae-dev-env-test
+```
+
+`2222:22`是端口号, 需要和Dockerfile里的对应上。
+`trae-test-container`是容器名，可以随意设置。
+`trae-dev-env-test`是使用的镜像名, 需要和前面对应上。
+
+### 3. 使用ssh远程连接主机
+
+<img width="337" height="318" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
+
+<img width="749" height="122" alt="image" src="https://github.com/user-attachments/assets/8fcdc804-43e1-4694-b5b8-ba4b7565d3e7" />
+
+点击确定后，可以选择在新窗口或当前窗口连接
+
+<img width="272" height="153" alt="image" src="https://github.com/user-attachments/assets/054b712b-3c48-451b-a9b3-e31084c0077b" />
+
+输入密码连接
+
+<img width="518" height="87" alt="image" src="https://github.com/user-attachments/assets/4404b890-9eb3-4665-aaad-5808b31e7e07" />
+
+成功了
+
+<img width="1150" height="869" alt="image" src="https://github.com/user-attachments/assets/01e63c6d-b624-4765-9487-63e5ae13f8ec" />
+
+
+## 方法二、(只能在VSCode中, 不能在cursor或TRAE中)
 
 `ctrl+shift+p`输入并选择
 
@@ -181,6 +244,7 @@ Dev Containers: Rebuild and Reopen in Container
 
 
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/758404f1-4381-4491-8cd6-a039ad22754e" />
+
 
 
 ## **可能的问题** ：
