@@ -111,7 +111,7 @@ New-NetFirewallRule -DisplayName "Allow Docker to Proxy" -Direction Inbound -Pro
 ## 2. 让部署的容器使用主机网络
 
 
-<img width="1032" height="906" alt="image" src="https://github.com/user-attachments/assets/2648664c-1b9c-4c82-b216-151a211d543d" />
+<img width="983" height="844" alt="image" src="https://github.com/user-attachments/assets/439c9514-46d9-46fe-a627-2773f5d9361f" />
 
 
 ## 3. 使用代理拉取镜像:
