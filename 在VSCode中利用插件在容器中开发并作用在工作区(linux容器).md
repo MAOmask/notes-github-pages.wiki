@@ -207,6 +207,12 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
 
+使用以下命令来连接, 注意更改对应端口号, 这里以`2222`示例
+
+```
+ssh root@localhost -p 2222
+```
+
 <img width="749" height="122" alt="image" src="https://github.com/user-attachments/assets/8fcdc804-43e1-4694-b5b8-ba4b7565d3e7" />
 
 点击确定后，可以更改别名来区分多个项目链接，然后选择在新窗口或当前窗口连接
