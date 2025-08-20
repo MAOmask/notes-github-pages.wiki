@@ -224,19 +224,7 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 
 ## **可能的问题** ：
 
-### 1. build失败
-
-<img width="919" height="413" alt="image" src="https://github.com/user-attachments/assets/47685227-7694-433b-a5a8-031f46511776" />
-
-如果失败了，请重启wsl
-
-```
-wsl --shutdown
-```
-
-并且重装Dev Container插件
-
-### 2. 在容器中apt无法访问外网
+1. 在容器中apt无法访问外网
 
 在容器中输入以下命令:
 
