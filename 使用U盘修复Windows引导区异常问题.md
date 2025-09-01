@@ -40,7 +40,7 @@ X：\Source>diskpart
 X：\Source>list volume
 ```
 
-插图
+<img width="622" height="323" alt="image" src="https://github.com/user-attachments/assets/05c2df52-fa8d-4a66-8a93-09f74b445a91" />
 
 选择卷
 
@@ -83,9 +83,48 @@ exit
 
 或
 
+<img width="1030" height="118" alt="image" src="https://github.com/user-attachments/assets/3c77419f-a467-46b1-8bbf-9471d7807acd" />
 
 清理引导区
 
 ```
 bcdboot C:\Windows /s S: /f UEFI
+```
+
+#### 若出现以下问题则需先格式化该卷
+
+<img width="818" height="91" alt="image" src="https://github.com/user-attachments/assets/d8b9f646-fe60-495d-8965-6629a75d9874" />
+
+1. 重新分配盘符
+
+```
+diskpart
+select volume 1       (选择你的EFI分区，通常是101MB的那个)
+remove letter=S:      (如果之前分配过S:，先移除)
+assign letter=S:      (重新分配盘符为S:)
+exit
+```
+
+2. 格式化分区
+
+```
+format S: /FS:FAT32
+```
+
+一律选是，格式化->卸载
+
+3. 执行重建命令
+
+```
+bcdboot C:\Windows /s S: /f UEFI
+```
+
+4. 移除临时盘符->重启电脑
+
+```
+diskpart
+select volume 1
+remove letter=S:
+exit
+exit
 ```
