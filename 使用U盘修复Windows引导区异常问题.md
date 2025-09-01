@@ -1,0 +1,91 @@
+## 问题类型
+
+<img width="790" height="494" alt="image" src="https://github.com/user-attachments/assets/659ea1ba-9628-4d17-b2de-a85862f82878" />
+
+引导配置数据文件不包含有效的操作系统信息。
+
+是​​引导配置数据（BCD）损坏或丢失​​导致的。
+
+# 一、开始解决问题(手动重建BCD文件)
+
+## 使用Windows启动U盘恢复
+
+关机->插入Windows启动U盘->开机->进入BIOS界面->选择U盘启动
+
+<img width="783" height="520" alt="image" src="https://github.com/user-attachments/assets/09b740e8-190c-4c45-955a-a6090c360ff4" />
+
+点击 下一页 ->在左下角选择 修复现有计算机
+
+<img width="488" height="356" alt="image" src="https://github.com/user-attachments/assets/9144fa84-c302-43b4-bd58-47bca5468333" />
+
+进入修复界面后选择“疑难解答”
+
+<img width="356" height="335" alt="image" src="https://github.com/user-attachments/assets/0cf425f6-8070-413b-9daa-844d4f963db3" />
+
+选择“高级选项”->选择“命令提示符”/“启动修复”
+
+选择启动修复就等他修复完重启就行
+
+## 进入命令界面修复
+
+输入diskpart进入磁盘命令行
+
+```
+X：\Source>diskpart
+```
+
+输入`list volume`输出所有分区
+
+```
+X：\Source>list volume
+```
+
+插图
+
+选择卷
+
+```
+select volume 1
+```
+
+分配盘符
+
+```
+assign letter=S:
+```
+
+退出
+
+```
+exit
+```
+
+重建BCD引导文件
+
+```
+bcdboot C:\Windows /s S: /f UEFI
+```
+
+移除临时盘符
+
+```
+diskpart
+select volume 1
+remove letter=S:
+exit
+```
+
+退出`exit`， 然后重启电脑
+
+### 可能出现的问题
+
+<img width="1035" height="130" alt="image" src="https://github.com/user-attachments/assets/995c7ecb-ab69-45ac-b186-fcddddc31f8d" />
+
+或
+
+
+清理引导区
+
+```
+bcdboot C:\Windows /s S: /f UEFI
+```
