@@ -93,17 +93,25 @@ winget install JanDeDobbeleer.OhMyPosh
 https://www.nerdfonts.com/font-downloads
 
 选择想要的字体(都可以)
-下载后解压并双击每一个.ttf，然后安装
+
+### 安装字体
+下载后解压并选中每一个.ttf，然后右键安装
 
 <img width="750" height="598" alt="image" src="https://github.com/user-attachments/assets/58d947eb-9fef-4562-ae4f-e94f455184e5" />
 
-依旧是wt里点开配置文件
+### 使用字体
+
+#### 方法一、wt里点开配置文件
 
 <img width="716" height="786" alt="image" src="https://github.com/user-attachments/assets/279217fb-0866-46f8-89d5-ece46e5034d4" />
 
 在此处添加字体
 
 <img width="417" height="219" alt="image" src="https://github.com/user-attachments/assets/f02ea236-06dc-4ba5-960b-5c8ce34ee9e4" />
+
+#### 方法二、在终端属性中修改
+
+<img width="979" height="630" alt="image" src="https://github.com/user-attachments/assets/99257ba4-fc1f-4dd7-a4ac-b27b44dc97a3" />
 
 ## 2. 设置主题
 
