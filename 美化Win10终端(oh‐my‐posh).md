@@ -73,22 +73,19 @@ Windows搜索框输入`wt`进入wt
 
 # 二、下载oh-my-posh
 
-## 1. 使用下述命令下载, 一路输入Y:
+## 方法一、使用winget
+
+### 1. 使用下述命令下载, 一路输入Y:
 
 ```
 winget install JanDeDobbeleer.OhMyPosh
 ```
 
-## 或者使用pwsh模块下载
+## 方法二、直接在Github发布页下载.msi执行文件
 
-```
-Install-Module oh-my-posh -Scope CurrentUser
-```
+进入 https://github.com/JanDeDobbeleer/oh-my-posh/releases 
 
-PowerShell 默认有一个“安全策略”，它会将 PSGallery（官方的 PowerShell 模块库）标记为“不受信任”的仓库，以防你无意中安装到恶意脚本。这是一个正常的安全提示。
-这里选择**yes**
-
-<img width="960" height="480" alt="image" src="https://github.com/user-attachments/assets/32ffb536-bfa2-494d-bab7-e0684d74d9da" />
+选择.msi文件, 下载后双击安装
 
 # 三、配置oh-my-posh
 ## 1. 设置字体
