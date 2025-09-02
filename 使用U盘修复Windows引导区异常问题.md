@@ -77,6 +77,8 @@ exit
 
 退出`exit`， 然后重启电脑
 
+---
+
 ### 可能出现的问题
 
 <img width="1035" height="130" alt="image" src="https://github.com/user-attachments/assets/995c7ecb-ab69-45ac-b186-fcddddc31f8d" />
@@ -85,10 +87,11 @@ exit
 
 <img width="1030" height="118" alt="image" src="https://github.com/user-attachments/assets/3c77419f-a467-46b1-8bbf-9471d7807acd" />
 
-清理引导区
+先​​删除旧的EFI引导文件夹清理引导区再执行重建命令
 
 ```
-bcdboot C:\Windows /s S: /f UEFI
+rd /s /q S:\EFI  #删除操作
+bcdboot C:\Windows /s S: /f UEFI  #重建操作
 ```
 
 #### 若出现以下问题则需先格式化该卷
@@ -111,7 +114,7 @@ exit
 format S: /FS:FAT32
 ```
 
-一律选是，格式化->卸载
+一律选是，格式化[Y]->卸载[Y]
 
 3. 执行重建命令
 
