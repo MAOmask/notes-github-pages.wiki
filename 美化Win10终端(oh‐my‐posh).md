@@ -79,6 +79,17 @@ Windows搜索框输入`wt`进入wt
 winget install JanDeDobbeleer.OhMyPosh
 ```
 
+## 或者使用pwsh模块下载
+
+```
+Install-Module oh-my-posh -Scope CurrentUser
+```
+
+PowerShell 默认有一个“安全策略”，它会将 PSGallery（官方的 PowerShell 模块库）标记为“不受信任”的仓库，以防你无意中安装到恶意脚本。这是一个正常的安全提示。
+这里选择**yes**
+
+<img width="960" height="480" alt="image" src="https://github.com/user-attachments/assets/32ffb536-bfa2-494d-bab7-e0684d74d9da" />
+
 # 三、配置oh-my-posh
 ## 1. 设置字体
 
