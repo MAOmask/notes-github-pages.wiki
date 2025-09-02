@@ -10,7 +10,7 @@ $host
 
 <img width="1057" height="273" alt="image" src="https://github.com/user-attachments/assets/f2cd5305-c851-4566-a30e-1df989cee1d0" />
 
-## 下载powershell7
+## 1. 下载powershell7
 
 ### 方法一、通过winget
 
