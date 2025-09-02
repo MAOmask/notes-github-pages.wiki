@@ -10,7 +10,9 @@ $host
 
 <img width="1057" height="273" alt="image" src="https://github.com/user-attachments/assets/f2cd5305-c851-4566-a30e-1df989cee1d0" />
 
-## 1.更新pwsh
+## 下载powershell7
+
+### 方法一、通过winget
 
 使用`winget search Microsoft.PowerShell`可查看PowerShell最新版本
 
@@ -41,6 +43,17 @@ winget install --id Microsoft.PowerShell.Preview --source winget
 > ```
 
 <img width="832" height="218" alt="image" src="https://github.com/user-attachments/assets/6b01580f-328c-4644-bd7d-16651c471331" />
+
+### 方法二、使用命令行直接安装
+
+在powershell中运行:
+
+```
+iex "& { $(irm https://aka.ms/install-powershell.ps1) } -UseMSI -Quiet"
+```
+
+<img width="849" height="124" alt="image" src="https://github.com/user-attachments/assets/edb80d04-d171-44bb-8ec4-342a28ccaa25" />
+
 
 ## 2. 推荐下载Window Terminal
 
