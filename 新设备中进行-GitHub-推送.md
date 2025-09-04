@@ -85,4 +85,8 @@ git remote set-url origin git@github.com:MAOmask/Demo.git
 
 
 
-# 五、结束
+# 五、拓展
+
+在VSCode中设置使用ssh克隆github项目
+
+<img width="973" height="670" alt="image" src="https://github.com/user-attachments/assets/91027215-1f11-4c38-8e1c-69c9fdc39d5e" />
