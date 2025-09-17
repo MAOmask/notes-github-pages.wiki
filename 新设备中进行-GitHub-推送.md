@@ -27,11 +27,54 @@ git config --global push.gpgsign false
 ssh-keygen -t ed25519 -C "你的邮箱@example.com"
 ```
 
-> 启动 ssh-agent 并添加密钥
+> 设置 ssh-agent 开机自启 并添加密钥
 
 ```
-eval "$(ssh-agent -s)"
+Start-Service ssh-agent
+gsudo Set-Service -Name ssh-agent -StartupType Automatic
 ssh-add ~/.ssh/id_ed25519
+```
+
+> 使用命令验证
+
+运行状态:
+
+```
+Get-Service ssh-agent | Format-List Name,Status,StartType
+```
+
+应为:
+```
+Name      : ssh-agent
+Status    : Running  
+StartType : Automatic
+```
+
+> 若无法连接使用以下神秘代码(使用其他端口)
+
+```
+$ErrorActionPreference = 'Stop'
+$sshDir = Join-Path $env:USERPROFILE ".ssh"
+if (!(Test-Path $sshDir)) { New-Item -ItemType Directory -Path $sshDir | Out-Null }
+$cfg = Join-Path $sshDir "config"
+$block = @"
+Host github.com
+  HostName ssh.github.com
+  User git
+  Port 443
+  IdentityFile $env:USERPROFILE\.ssh\id_ed25519
+  IdentitiesOnly yes
+"@
+if (Test-Path $cfg) {
+  $ts = Get-Date -Format "yyyyMMdd-HHmmss"
+  Copy-Item $cfg "$cfg.bak-$ts"
+  $existing = Get-Content $cfg -Raw
+  Set-Content -Path $cfg -Value ($block + "`r`n" + $existing)
+} else {
+  Set-Content -Path $cfg -Value $block
+}
+Write-Host "SSH config updated at: $cfg"
+Get-Content $cfg -First 20 
 ```
 
 > 复制公钥并添加到 GitHub
