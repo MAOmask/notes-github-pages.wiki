@@ -108,13 +108,23 @@ wsl -l -v --all
 New-NetFirewallRule -DisplayName "Allow Docker to Proxy" -Direction Inbound -Protocol TCP -LocalPort 7897 -RemoteAddress 172.16.0.0/12 -Action Allow
 ```
 
-## 2. 让部署的容器使用主机网络
+## 2. 配置VPN/代理
+
+**方法一、直接使用虚拟网卡(推荐)**
+
+**在Clash里打开TUN模式即可，docker-desktop无需任何设置**
+
+<img width="940" height="700" alt="image" src="https://github.com/user-attachments/assets/275a871d-4d84-4a4d-afab-df29b259185b" />
+
+**方法二、使用代理(不推荐，可能代理失败)**
+
+### (1) 让部署的容器使用主机网络
 
 
 <img width="983" height="844" alt="image" src="https://github.com/user-attachments/assets/439c9514-46d9-46fe-a627-2773f5d9361f" />
 
 
-## 3. 使用代理拉取镜像:
+### (2). 使用代理拉取镜像:
 
 
 <img width="1032" height="906" alt="image" src="https://github.com/user-attachments/assets/cf36acc9-3147-4239-99e2-0c961e2f5063" />
