@@ -186,6 +186,32 @@ EXPOSE 22
 # 配置工作区
 WORKDIR /app
 
+# ==================== ZSH 配置部分 ====================
+# 如需禁用zsh配置，请将下面的ENV设置为false
+ENV ENABLE_ZSH_CONFIG=true
+
+# 安装和配置ZSH
+RUN if [ "$ENABLE_ZSH_CONFIG" = "true" ]; then \
+    # 更新源并下载zsh依赖
+    apt update && apt install -y zsh && \
+    # 下载并安装oh-my-zsh
+    sh -c "$(curl -fsSL https://install.ohmyz.sh/)" "" --unattended && \
+    # 下载zsh插件
+    git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting && \
+    git clone https://github.com/zsh-users/zsh-autosuggestions.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions && \
+    # 配置zsh配置文件
+    sed -i 's/ZSH_THEME="robbyrussell"/ZSH_THEME="geoffgarside"/g' ~/.zshrc && \
+    sed -i 's/plugins=(git)/plugins=(git zsh-autosuggestions zsh-syntax-highlighting z extract web-search forgit git-extra-commands)/g' ~/.zshrc && \
+    # 为developer用户也配置zsh
+    cp -r ~/.oh-my-zsh /home/developer/ && \
+    chown -R developer:developer /home/developer/.oh-my-zsh && \
+    cp ~/.zshrc /home/developer/ && \
+    chown developer:developer /home/developer/.zshrc && \
+    # 设置zsh为默认shell
+    chsh -s /bin/zsh && \
+    usermod -s /bin/zsh developer; \
+    fi
+
 # 启动SSH服务的命令
 CMD ["/usr/sbin/sshd", "-D"]
 ```
