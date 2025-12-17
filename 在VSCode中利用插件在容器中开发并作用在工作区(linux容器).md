@@ -201,7 +201,7 @@ RUN if [ "$ENABLE_ZSH_CONFIG" = "true" ]; then \
     git clone https://github.com/zsh-users/zsh-autosuggestions.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions && \
     # 配置zsh配置文件
     sed -i 's/ZSH_THEME="robbyrussell"/ZSH_THEME="geoffgarside"/g' ~/.zshrc && \
-    sed -i 's/plugins=(git)/plugins=(git zsh-autosuggestions zsh-syntax-highlighting z extract web-search forgit git-extra-commands)/g' ~/.zshrc && \
+    sed -i 's/plugins=(git)/plugins=(git zsh-autosuggestions zsh-syntax-highlighting z extract web-search)/g' ~/.zshrc && \
     # 为developer用户也配置zsh
     cp -r ~/.oh-my-zsh /home/developer/ && \
     chown -R developer:developer /home/developer/.oh-my-zsh && \
