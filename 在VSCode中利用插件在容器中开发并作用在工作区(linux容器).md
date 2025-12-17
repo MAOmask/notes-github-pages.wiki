@@ -168,6 +168,7 @@ RUN apt-get update && apt-get install -y \
 RUN mkdir /var/run/sshd && \
     echo 'PermitRootLogin yes' >> /etc/ssh/sshd_config && \
     echo 'PasswordAuthentication yes' >> /etc/ssh/sshd_config && \
+    sed -i 's/#ListenAddress 0.0.0.0/ListenAddress 0.0.0.0/' /etc/ssh/sshd_config && \
     ssh-keygen -A
 
 # 设置root密码
@@ -216,6 +217,10 @@ docker run -d -p 2222:22 --name trae-test-container -v c:\Users\MAO\Desktop\test
 `trae-dev-env-test`是使用的镜像名, 需要和前面对应上。
 
 ## 3. 使用ssh远程连接主机
+
+先确保扩展已经安装
+
+<img width="1045" height="662" alt="image" src="https://github.com/user-attachments/assets/fdfd9fa1-d36d-4eb2-8e61-e871d92562aa" />
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/075c0d47-5b4b-4ecf-b615-1851fc222429" />
 
