@@ -138,19 +138,8 @@ New-NetFirewallRule -DisplayName "Allow Docker to Proxy" -Direction Inbound -Pro
 ```
 FROM ubuntu:22.04
 
-# 避免在安装过程中出现交互提示
-ENV DEBIAN_FRONTEND=noninteractive
-
-# 设置国内镜像源（阿里云）
-RUN sed -i 's|http://archive.ubuntu.com/ubuntu|http://mirrors.aliyun.com/ubuntu|g' /etc/apt/sources.list && \
-    sed -i 's|http://security.ubuntu.com/ubuntu|http://mirrors.aliyun.com/ubuntu|g' /etc/apt/sources.list
-
-# 显式设置代理（可选，若网络受限）
-ENV http_proxy=http://host.docker.internal:7897
-ENV https_proxy=http://host.docker.internal:7897
-
 # 更新包索引并安装基础依赖
-RUN apt-get update && apt-get install -y \
+RUN apt update && apt install -y \
     wget \
     gnupg \
     software-properties-common \
@@ -162,6 +151,8 @@ RUN apt-get update && apt-get install -y \
     build-essential \
     vim \
     git \
+    git-lfs \
+    python3-pip \
     && rm -rf /var/lib/apt/lists/*
 
 # 配置SSH服务
@@ -173,12 +164,6 @@ RUN mkdir /var/run/sshd && \
 
 # 设置root密码
 RUN echo 'root:1212' | chpasswd
-
-# 创建developer用户并设置密码
-RUN useradd -m developer && echo 'developer:developer' | chpasswd
-
-# 为developer用户添加sudo权限
-RUN usermod -aG sudo developer
 
 # 暴露SSH端口
 EXPOSE 22
@@ -202,14 +187,8 @@ RUN if [ "$ENABLE_ZSH_CONFIG" = "true" ]; then \
     # 配置zsh配置文件
     sed -i 's/ZSH_THEME="robbyrussell"/ZSH_THEME="geoffgarside"/g' ~/.zshrc && \
     sed -i 's/plugins=(git)/plugins=(git zsh-autosuggestions zsh-syntax-highlighting z extract web-search)/g' ~/.zshrc && \
-    # 为developer用户也配置zsh
-    cp -r ~/.oh-my-zsh /home/developer/ && \
-    chown -R developer:developer /home/developer/.oh-my-zsh && \
-    cp ~/.zshrc /home/developer/ && \
-    chown developer:developer /home/developer/.zshrc && \
     # 设置zsh为默认shell
-    chsh -s /bin/zsh && \
-    usermod -s /bin/zsh developer; \
+    chsh -s /bin/zsh; \
     fi
 
 # 启动SSH服务的命令
