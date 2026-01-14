@@ -32,7 +32,7 @@ ssh-keygen -t ed25519 -C "你的邮箱@example.com"
 ```
 Start-Service ssh-agent
 gsudo Set-Service -Name ssh-agent -StartupType Automatic
-ssh-add ~/.ssh/id_ed25519
+ssh-add $HOME\.ssh\id_ed25519
 ```
 
 > 使用命令验证
