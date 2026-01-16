@@ -159,7 +159,7 @@ RUN apt update && apt install -y \
     libavformat-dev \
     libswscale-dev \
     libsndfile1-dev \
-    ffmpeg
+    ffmpeg \
     && rm -rf /var/lib/apt/lists/*
 
 # 配置SSH服务
