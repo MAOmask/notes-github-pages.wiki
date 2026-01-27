@@ -25,7 +25,7 @@ wsl --update --web-download
 或者重启微软商店
 
 ```
-Get-AppxService *WindowsStore* | Restart-Service
+wsreset.exe
 ```
 
 ## 2. 下载容器
