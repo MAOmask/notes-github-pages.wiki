@@ -400,3 +400,7 @@ SNI: 域名
 使用的客户端需要是支持那个加密协议的，最好使用以下推荐：
 
 <img width="1107" height="364" alt="image" src="https://github.com/user-attachments/assets/046d9110-1eae-4800-9a7e-881bdd1c0c90" />
+
+## 结尾
+
+现在你的烦恼从**稳定的VPN**到**干净且便宜**的vps了
