@@ -1,4 +1,10 @@
 
+## 一键测试脚本
+
+```
+bash <(curl -sL https://run.NodeQuality.com)
+```
+
 ## 流媒体及 AI 解锁测试
 ```
 bash <(curl -sL https://Check.Place) -H
