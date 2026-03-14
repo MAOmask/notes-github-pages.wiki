@@ -119,14 +119,18 @@ https://www.youtube.com/watch?v=NnyG3DyZbN8&t=13s
 <img width="1788" height="847" alt="image" src="https://github.com/user-attachments/assets/b9c77b58-2afe-4531-850f-b0194bb224ef" />
 
 点击添加记录:
+
 类型: A
+
 名称: 随便
+
 IPv4地址: vps的公网IP
+
 代理状态: 打开
 
 点击**保存**
 
-<img width="1396" height="536" alt="image" src="https://github.com/user-attachments/assets/dc76c60c-6230-4f74-8b24-99e93f67c139" />
+<img width="1137" height="451" alt="image" src="https://github.com/user-attachments/assets/80d1958b-0f84-490a-b7f8-e5cef12233a2" />
 
 
 ## 四、ssh连接vps并配置x-ui面板
