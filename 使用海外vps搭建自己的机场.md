@@ -62,7 +62,7 @@ https://www.youtube.com/watch?v=NnyG3DyZbN8&t=13s
 
 在此页面中复制DNS服务器名称，然后在阿里云的DNS设置中修为cloudflare的DNS服务器
 
-进入阿里云控制台(https://dc.console.aliyun.com/)后选择更改购买的域名，点击`管理`按钮
+进入阿里云控制台( https://dc.console.aliyun.com/ )后选择更改购买的域名，点击`管理`按钮
 
 <img width="1823" height="576" alt="image" src="https://github.com/user-attachments/assets/2b8164f2-9214-46ff-861c-53129e0b080b" />
 
@@ -135,7 +135,7 @@ IPv4地址: vps的公网IP
 
 ## 四、ssh连接vps并配置x-ui面板
 
-这里使用finalshell(https://www.hostbuf.com/t/988.html)进行ssh连接
+这里使用finalshell( https://www.hostbuf.com/t/988.html )进行ssh连接
 
 点击文件夹图标
 
@@ -258,7 +258,7 @@ Would you like to modify --reloadcmd for ACME? (y/n): n
 
 返回这个绿色的就证明成功了
 
-<img width="655" height="405" alt="image" src="https://github.com/user-attachments/assets/4c4c0faf-0e79-4975-a705-fa727d94b1a5" />
+<img width="821" height="505" alt="image" src="https://github.com/user-attachments/assets/69f65bc5-f748-4aa9-969b-ad92a41e4eb8" />
 
 推荐记事本保存起来，命令行输入**x-ui**进入面板选项
 
