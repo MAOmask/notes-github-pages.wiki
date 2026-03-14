@@ -394,7 +394,7 @@ SNI: 域名
 
 点击**创建**
 
-<img width="644" height="2192" alt="image" src="https://github.com/user-attachments/assets/383390f3-2470-4ee3-964c-72fdf523821d" />
+<img width="644" height="2192" alt="550559356-383390f3-2470-4ee3-964c-72fdf523821d" src="https://github.com/user-attachments/assets/9647c58f-1aef-47c2-b007-7f41015a34ae" />
 
 点击**+**号，点击二维码，扫码即可
 
