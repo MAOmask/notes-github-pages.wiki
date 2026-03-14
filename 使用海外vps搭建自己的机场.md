@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=NnyG3DyZbN8&t=13s
 
 进入官网https://dash.cloudflare.com/
 
-<img width="843" height="1026" alt="image" src="https://github.com/user-attachments/assets/0baaf488-0f40-4a6a-ab62-0717642792f8" />
+<img width="688" height="808" alt="image" src="https://github.com/user-attachments/assets/93e98d4d-f91d-4404-a035-d49ca44601cb" />
 
 在账户主页输入更改申请的域名
 点击继续
