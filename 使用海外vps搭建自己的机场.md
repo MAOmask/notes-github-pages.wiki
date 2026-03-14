@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=NnyG3DyZbN8&t=13s
 可以看到，无论是首年还是续费，费用都是7元，非常的划算。
 点击立即购买后等待审核即可。
 
-<img width="494" height="123" alt="image" src="https://github.com/user-attachments/assets/d7723db0-d13f-4b60-9deb-5e640c19fe87" />
+<img width="680" height="172" alt="image" src="https://github.com/user-attachments/assets/de4c9a5b-649b-4c28-a09a-8107530e9562" />
 
 
 ## 二、cloudflare托管域名
