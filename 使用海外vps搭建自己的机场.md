@@ -239,10 +239,10 @@ acme.sh installed successfully
 Please enter your domain name: 
 ```
 
-上面那个是设定域名，域名是刚刚在cloudflare设置的名称+主域名的组合，比如我的主域名是258033.xyz，名称是tr，所以就填入: **tr.258033.xyz**
+上面那个是设定域名，域名是刚刚在cloudflare设置的名称+主域名的组合，比如我的主域名是test.xyz，名称是tr，所以就填入: **tr.test.xyz**
 
 ```使用默认的80端口, 直接回车
-Your domain is: tr.258033.xyz, checking it...
+Your domain is: tr.test.xyz, checking it...
 Your domain is ready for issuing certificates now...
 Please choose which port to use (default is 80): 
 ```
@@ -352,15 +352,15 @@ Please enter your selection [0-25]: 18
         0. Back to Main Menu
 Choose an option: 5
 Available domains:
-tr.258033.xyz
-Please choose a domain to set the panel paths: tr.258033.xyz
+tr.test.xyz
+Please choose a domain to set the panel paths: tr.test.xyz
 set certificate public key success
 set certificate private key success
 set certificate for subscription public key success
 set certificate for subscription private key success
-Panel paths set for domain: tr.258033.xyz
-  - Certificate File: /root/cert/tr.258033.xyz/fullchain.pem
-  - Private Key File: /root/cert/tr.258033.xyz/privkey.pem
+Panel paths set for domain: tr.test.xyz
+  - Certificate File: /root/cert/tr.test.xyz/fullchain.pem
+  - Private Key File: /root/cert/tr.test.xyz/privkey.pem
 [INF] x-ui and xray Restarted successfully 
 
 Press enter to return to the main menu: 
