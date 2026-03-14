@@ -1,4 +1,4 @@
-# 本教程禁止用于违法用途！！！违者与我无关
+# 本教程请在不违反当地法律条款的前提下阅读
 
 ## 感谢部分
 
@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=NnyG3DyZbN8&t=13s
 
 进入cloudflare，进入账户主页->域->配置DNS
 
-<img width="1788" height="847" alt="image" src="https://github.com/user-attachments/assets/b9c77b58-2afe-4531-850f-b0194bb224ef" />
+<img width="1920" height="891" alt="image" src="https://github.com/user-attachments/assets/41509c86-b20e-4d99-9d92-fdf43eaad186" />
 
 点击添加记录:
 
