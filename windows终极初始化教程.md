@@ -50,10 +50,49 @@ https://pixpin.cn/
 
 下载链接：
 
-
+https://github.com/EcoPasteHub/EcoPaste
 
 配置：
 
+剪贴板：
+
+<img width="594" height="1438" alt="image" src="https://github.com/user-attachments/assets/efd94dfc-4b3f-4aad-8f92-74084e924ff6" />
+
+历史记录：
+
+<img width="594" height="317" alt="image" src="https://github.com/user-attachments/assets/dcbcb691-0eee-470e-89b7-d25ac6da8b6a" />
+
 通用设置：
 
+<img width="605" height="751" alt="image" src="https://github.com/user-attachments/assets/2cec4490-c944-48b2-a35d-d2e42c791350" />
+
+快捷键：
+
+<img width="598" height="416" alt="image" src="https://github.com/user-attachments/assets/111db20e-b9b3-48b2-ae02-1d9b67a38a57" />
+
+### (3). 窗口置顶工具 - cclose
+
+下载链接：
+
+https://github.com/chaohershi/cclose/releases
+
+设置：
+
+<img width="368" height="188" alt="image" src="https://github.com/user-attachments/assets/a7fa22b7-d464-409d-8374-5f909dfea6b2" />
+
+## 2. 安全工具
+
+### 卡巴斯基
+
+下载链接：
+
+https://www.kaspersky.com.tw/downloads
+
+## 3. 办公软件
+
+### (1). office全家桶破解 - office Tool Plus
+
+下载链接：
+
+https://www.officetool.plus/zh-cn/introduction/download.html
 
