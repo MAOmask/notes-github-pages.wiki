@@ -104,6 +104,10 @@ https://www.officetool.plus/zh-cn/introduction/download.html
 
 [2]. 部署
 
+选择安装产品->选择安装语言->点击开始部署
+
+<img width="1149" height="780" alt="image" src="https://github.com/user-attachments/assets/bb25b89e-29c3-44bd-ae49-203f9985281d" />
+
 
 
 [3]. 激活
@@ -112,5 +116,4 @@ KMS主机：kms.03k.org
 
 <img width="1018" height="726" alt="image" src="https://github.com/user-attachments/assets/d9619a99-d618-44c5-9e6c-4919ca8d4d77" />
 
-![Uploading image.png…]()
-
+<img width="1188" height="776" alt="image" src="https://github.com/user-attachments/assets/82efb672-efca-4d2e-bbeb-7370713f8211" />
