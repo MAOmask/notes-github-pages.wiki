@@ -16,7 +16,7 @@ https://github.com/zbezj/HEU_KMS_Activator
 
 ## 2.2 使用激活工具激活windows
 
-# 3 软件准备
+# 3 软件安装
 
 ## 3.1 基础工具
 
@@ -292,3 +292,68 @@ mise install
 https://download.visualstudio.microsoft.com/download/pr/83ec5fa2-d38d-43d5-9f58-31ea8e1c66e4/741736b84677327922fbffb54a6938931cdfd0e1f0ecf66662c9beb5f08fdf3d/vs_BuildTools.exe
 
 安装后打开安装器下载C++桌面环境
+
+# 4 界面美化
+
+## 4.1 系统图标美化
+
+
+## 4.2 任务栏美化
+
+### 4.2.1 系统资源监控软件 (可跳过)
+
+(1). 下载
+
+https://github.com/zhongyang219/TrafficMonitor
+
+(2). 设置
+
+<img width="558" height="530" alt="image" src="https://github.com/user-attachments/assets/0f339a3d-812c-42e2-8180-9a42b7dcf62b" />
+
+<img width="497" height="1026" alt="image" src="https://github.com/user-attachments/assets/43803d65-7c63-4d79-be5e-71f13fc57b6a" />
+
+<img width="558" height="268" alt="image" src="https://github.com/user-attachments/assets/6fcb1c67-c9ed-44f1-9209-d2316dce7a0a" />
+
+<img width="558" height="527" alt="image" src="https://github.com/user-attachments/assets/b9a04392-c525-41bf-b0af-bd0bcd8dfa2a" />
+
+(3). 居中显示
+
+右键任务栏选择创建工具栏
+
+<img width="616" height="285" alt="image" src="https://github.com/user-attachments/assets/663d7124-717b-43c1-871a-e8f4102256a1" />
+
+创建文件夹，然后选择该文件夹
+
+<img width="742" height="472" alt="image" src="https://github.com/user-attachments/assets/2eebd544-467a-455d-ad76-910216e45191" />
+
+右键任务栏，取消任务栏锁定
+
+<img width="372" height="620" alt="image" src="https://github.com/user-attachments/assets/5c1acfdc-e0ca-4429-a6b2-850b158f2b69" />
+
+拖动工具栏使得监控显示居中
+
+<img width="162" height="38" alt="image" src="https://github.com/user-attachments/assets/c0c38a95-124e-4668-af4a-1c42a4844e37" />
+
+关闭工具栏标题、文本
+
+<img width="378" height="183" alt="image" src="https://github.com/user-attachments/assets/f366e667-b923-47c8-a9c4-b5e6496bdb51" />
+
+锁定工具栏
+
+### 4.2.2 任务栏设置
+
+<img width="747" height="994" alt="image" src="https://github.com/user-attachments/assets/2f090fab-8f19-4203-8410-3751538e50af" />
+
+## 4.3 底部常用应用显示 - NeXuS
+
+(1). 下载：
+
+http://www.winstep.net/
+
+(2). 设置：
+
+<img width="943" height="723" alt="image" src="https://github.com/user-attachments/assets/617c5a3d-ad4b-4457-8e76-0fd19b9a35b5" />
+
+<img width="921" height="537" alt="image" src="https://github.com/user-attachments/assets/4824e1fa-dd1c-4de2-aa91-48d2c96eec10" />
+
+
