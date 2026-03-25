@@ -297,6 +297,19 @@ https://download.visualstudio.microsoft.com/download/pr/83ec5fa2-d38d-43d5-9f58-
 
 ## 4.1 系统图标美化
 
+### 4.1.1 图标文件下载
+
+https://zhutix.com/ico/candy-icons/
+
+下载7tsp版
+
+<img width="1061" height="495" alt="image" src="https://github.com/user-attachments/assets/c2a3f0c5-15d7-44f4-9758-c27d9b4e0737" />
+
+### 4.1.2 应用图标
+
+参考教程
+
+https://zhutix.com/tools/7tsp-gui/
 
 ## 4.2 任务栏美化
 
@@ -356,4 +369,6 @@ http://www.winstep.net/
 
 <img width="921" height="537" alt="image" src="https://github.com/user-attachments/assets/4824e1fa-dd1c-4de2-aa91-48d2c96eec10" />
 
+<img width="922" height="576" alt="image" src="https://github.com/user-attachments/assets/a064958c-80c5-4674-bfe6-4ff56a7f4f96" />
 
+<img width="943" height="634" alt="image" src="https://github.com/user-attachments/assets/03e0b503-daee-472d-826f-fdac7a0fbd86" />
