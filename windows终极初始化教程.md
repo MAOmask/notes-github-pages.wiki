@@ -96,3 +96,21 @@ https://www.kaspersky.com.tw/downloads
 
 https://www.officetool.plus/zh-cn/introduction/download.html
 
+解压后打开，激活教程：
+
+[1]. 卸载原有的office （已卸载可跳过）
+
+<img width="1008" height="772" alt="image" src="https://github.com/user-attachments/assets/68c814cc-5b9f-4c31-9003-7b9dc15da6cf" />
+
+[2]. 部署
+
+
+
+[3]. 激活
+
+KMS主机：kms.03k.org
+
+<img width="1018" height="726" alt="image" src="https://github.com/user-attachments/assets/d9619a99-d618-44c5-9e6c-4919ca8d4d77" />
+
+![Uploading image.png…]()
+
