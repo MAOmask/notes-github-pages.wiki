@@ -1,26 +1,26 @@
-# 一、使用administrator用户
+# 1 使用administrator用户
 
-## 1. 启用Administrator用户
+## 1.1 启用Administrator用户
 
 ```powershell
 net user administrator /active:yes
 ```
 
-# 二、激活windows
+# 2 激活windows
 
-## 1. 下载激活工具
+## 2.1 下载激活工具
 
 ```github链接
 https://github.com/zbezj/HEU_KMS_Activator
 ```
 
-## 2. 使用激活工具激活windows
+## 2.2 使用激活工具激活windows
 
-# 三、软件准备
+# 3 软件准备
 
-## 1. 基础工具
+## 3.1 基础工具
 
-### (1). 截图工具 - pixpin
+### 3.1.1 截图工具 - pixpin
 
 下载：
 
@@ -46,7 +46,7 @@ https://pixpin.cn/
 
 <img width="750" height="474" alt="image" src="https://github.com/user-attachments/assets/b409d55c-7b5a-4d37-9458-183aa38fa7b7" />
 
-### (2). 剪贴板工具 - EcoPaste
+### 3.1.2 剪贴板工具 - EcoPaste
 
 下载链接：
 
@@ -70,7 +70,7 @@ https://github.com/EcoPasteHub/EcoPaste
 
 <img width="598" height="416" alt="image" src="https://github.com/user-attachments/assets/111db20e-b9b3-48b2-ae02-1d9b67a38a57" />
 
-### (3). 窗口置顶工具 - cclose
+### 3.1.3 窗口置顶工具 - cclose
 
 下载链接：
 
@@ -80,17 +80,15 @@ https://github.com/chaohershi/cclose/releases
 
 <img width="368" height="188" alt="image" src="https://github.com/user-attachments/assets/a7fa22b7-d464-409d-8374-5f909dfea6b2" />
 
-## 2. 安全工具
-
-### 卡巴斯基
+## 3.2 安全工具 - 卡巴斯基
 
 下载链接：
 
 https://www.kaspersky.com.tw/downloads
 
-## 3. 办公软件
+## 3.3. 办公软件
 
-### (1). office全家桶破解 - office Tool Plus
+### 3.3.1 office全家桶破解 - office Tool Plus
 
 下载链接：
 
@@ -98,22 +96,199 @@ https://www.officetool.plus/zh-cn/introduction/download.html
 
 解压后打开，激活教程：
 
-[1]. 卸载原有的office （已卸载可跳过）
+(1). 卸载原有的office （已卸载可跳过）
 
 <img width="1008" height="772" alt="image" src="https://github.com/user-attachments/assets/68c814cc-5b9f-4c31-9003-7b9dc15da6cf" />
 
-[2]. 部署
+(2). 部署
 
 选择安装产品->选择安装语言->点击开始部署
 
 <img width="1149" height="780" alt="image" src="https://github.com/user-attachments/assets/bb25b89e-29c3-44bd-ae49-203f9985281d" />
 
+<img width="1149" height="780" alt="image" src="https://github.com/user-attachments/assets/e9a144b1-e69e-4803-ade9-0b430305bf31" />
 
 
-[3]. 激活
+(3). 激活
 
 KMS主机：kms.03k.org
 
 <img width="1018" height="726" alt="image" src="https://github.com/user-attachments/assets/d9619a99-d618-44c5-9e6c-4919ca8d4d77" />
 
 <img width="1188" height="776" alt="image" src="https://github.com/user-attachments/assets/82efb672-efca-4d2e-bbeb-7370713f8211" />
+
+## 3.4 传输软件 - localsend
+
+下载链接：
+
+https://localsend.org/zh-CN/download
+
+配置：
+
+互联设备的localsend端口号需要一致
+
+<img width="891" height="639" alt="image" src="https://github.com/user-attachments/assets/519f1d85-ac4e-426c-8ddd-f2023834da70" />
+
+## 3.5 网络软件
+
+### 3.5.1. V2rayN (推荐)
+
+下载：
+
+https://github.com/2dust/v2rayn/releases
+
+### 3.5.2 clash - Clash官网各版本Clash下载地址及备份下载地址
+
+下载：
+
+https://github.com/clashdownload/Clash?tab=readme-ov-file
+
+## 3.6 编译环境相关
+
+### 3.6.1 终端美化 - oh-my-posh
+
+详情见 https://github.com/MAOmask/notes-github-pages/wiki/%E7%BE%8E%E5%8C%96Win10%E7%BB%88%E7%AB%AF(oh%E2%80%90my%E2%80%90posh) 
+
+### 3.6.2 应用商店管理 - scoop
+
+(1). 安装 Scoop（包管理器）
+下载并安装
+以 Administrator 身份运行 PowerShell：
+
+```powershell
+# 设置执行策略，允许本地脚本运行
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+# 下载安装脚本
+Invoke-WebRequest -Uri https://get.scoop.sh -OutFile install.ps1
+
+# 使用 -RunAsAdmin 参数执行（Administrator 用户必需）
+.\install.ps1 -RunAsAdmin
+```
+
+(2). 添加软件库（Bucket）
+
+```powershell
+# main: Scoop 官方默认库，包含经过严格审查的开源 CLI 工具
+scoop bucket add main
+
+# extras: 包含大量非 CLI 的常用软件
+scoop bucket add extras
+
+# versions: 如果你需要旧版本的软件
+scoop bucket add versions
+```
+
+```国内镜像版
+# main: Scoop 官方默认库，包含经过严格审查的开源 CLI 工具
+scoop bucket add main https://gitee.com/scoop-installer/Main
+
+# extras: 包含大量非 CLI 的常用软件
+scoop bucket add extras https://gitee.com/scoop-installer/Extras
+
+# versions: 如果你需要旧版本的软件
+scoop bucket add versions https://gitee.com/scoop-installer/Versions
+```
+
+(3). 配置多线程下载（可选但推荐）
+
+```powershell
+# 安装 Aria2
+scoop install aria2
+
+# 启用多线程下载
+scoop config aria2-enabled true
+scoop config aria2-max-connection-per-server 16
+scoop config aria2-split 16
+```
+
+(4). 新电脑快速配置
+
+换了新电脑，如何一键恢复所有 Scoop 软件？
+以 JSON 格式导出已安装的应用程序、存储库（以及可选的配置）：
+
+```
+scoop export > scoop_backup.json
+```
+
+从指定的 JSON 格式文件导入已安装的应用程序、存储库（以及配置）：
+
+```
+scoop import scoop_backup.json
+```
+
+### 3.6.3 安装 Mise（运行时版本管理器）
+
+(1). 安装 Mise
+
+```powershell
+scoop install mise
+```
+
+(2). 配置 PowerShell Profile
+
+编辑 PowerShell 配置文件：
+
+```powershell
+notepad $PROFILE
+```
+
+添加以下内容：
+
+```powershell
+# 确保 Mise 和 Scoop 在 PATH 中
+$env:PATH = "$env:USERPROFILE\scoop\shims;$env:USERPROFILE\AppData\Local\mise\shims;$env:PATH"
+
+# 初始化 Mise（关键！）
+$env:MISE_SHELL = "pwsh"
+Invoke-Expression (&mise activate pwsh | Out-String)
+```
+
+(3). 重新加载配置
+
+```powershell
+. $PROFILE
+```
+
+(4). 常用 Mise 命令
+
+| 命令                                | 作用           |
+| --------------------------------- | ------------ |
+| `mise use <tool>@<version>`       | 当前目录安装指定版本   |
+| `mise use -g <tool>@<version>`    | 全局安装         |
+| `mise list`                       | 查看已安装的工具     |
+| `mise list <tool>`                | 查看指定工具的已安装版本 |
+| `mise uninstall <tool>@<version>` | 卸载指定版本       |
+| `mise uninstall <tool>`           | 卸载所有版本       |
+| `mise prune`                      | 清理未使用的版本     |
+| `mise doctor`                     | 诊断检查         |
+| `mise current`                    | 查看当前激活的工具    |
+
+(5). 团队环境统一
+
+将 `mise.toml` 提交到 Git 仓库：
+
+```toml
+[tools]
+node = "20"
+rust = "stable"
+
+[env]
+NODE_ENV = "development"
+```
+
+新成员只需：
+
+```powershell
+git clone <repo>
+cd <repo>
+mise install
+```
+
+### 3.6.4 安装MSVC
+
+下载链接
+
+https://download.visualstudio.microsoft.com/download/pr/83ec5fa2-d38d-43d5-9f58-31ea8e1c66e4/741736b84677327922fbffb54a6938931cdfd0e1f0ecf66662c9beb5f08fdf3d/vs_BuildTools.exe
+
+安装后打开安装器下载C++桌面环境
