@@ -34,7 +34,9 @@ https://www.internetdownloadmanager.com/
 
 激活工具：
 
-https://pan.quark.cn/s/467cfd01864c
+```powershell
+irm "https://bit.ly/idm_Activate" | iex
+```
 
 设置：
 
