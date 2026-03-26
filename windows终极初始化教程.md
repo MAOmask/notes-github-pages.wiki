@@ -1,4 +1,4 @@
-# 1 使用administrator用户
+# 1 使用administrator用户 (需补充)
 
 ## 1.1 启用Administrator用户
 
@@ -6,7 +6,7 @@
 net user administrator /active:yes
 ```
 
-# 2 激活windows
+# 2 激活windows (需补充)
 
 ## 2.1 下载激活工具
 
@@ -86,7 +86,7 @@ https://github.com/chaohershi/cclose/releases
 
 https://www.kaspersky.com.tw/downloads
 
-## 3.3. 办公软件
+## 3.3 办公软件
 
 ### 3.3.1 office全家桶破解 - office Tool Plus
 
@@ -131,7 +131,7 @@ https://localsend.org/zh-CN/download
 
 ## 3.5 网络软件
 
-### 3.5.1. V2rayN (推荐)
+### 3.5.1 V2rayN (推荐)
 
 下载：
 
