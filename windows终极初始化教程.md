@@ -20,7 +20,13 @@ https://github.com/zbezj/HEU_KMS_Activator
 
 ## 3.1 基础工具
 
-### 3.1.1 截图工具 - pixpin
+### 3.1.1 解压软件 - winrar
+
+下载链接：
+
+https://www.winrar.com.cn/download.htm
+
+### 3.1.2 截图工具 - pixpin
 
 下载：
 
@@ -46,7 +52,7 @@ https://pixpin.cn/
 
 <img width="750" height="474" alt="image" src="https://github.com/user-attachments/assets/b409d55c-7b5a-4d37-9458-183aa38fa7b7" />
 
-### 3.1.2 剪贴板工具 - EcoPaste
+### 3.1.3 剪贴板工具 - EcoPaste
 
 下载链接：
 
@@ -70,7 +76,7 @@ https://github.com/EcoPasteHub/EcoPaste
 
 <img width="598" height="416" alt="image" src="https://github.com/user-attachments/assets/111db20e-b9b3-48b2-ae02-1d9b67a38a57" />
 
-### 3.1.3 窗口置顶工具 - cclose
+### 3.1.4 窗口置顶工具 - cclose
 
 下载链接：
 
