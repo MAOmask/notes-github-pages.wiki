@@ -38,6 +38,17 @@ https://www.internetdownloadmanager.com/
 irm "https://bit.ly/idm_Activate" | iex
 ```
 
+解释
+
+```
+[1] Activate - 永久激活IDM（推荐）
+[2] Freeze Trial - 冻结试用期
+[3] Reset Activation / Trial - 重置激活状态
+[4] Download IDM - 下载最新版IDM
+[5] Help - 查看帮助文档
+[0] Exit - 退出脚本
+```
+
 设置：
 
 <img width="642" height="801" alt="image" src="https://github.com/user-attachments/assets/ab808dfa-eb1a-4b85-a127-c6eb798d3df7" />
