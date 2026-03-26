@@ -8,7 +8,7 @@ net user administrator /active:yes
 
 # 2 激活windows (需补充)
 
-## 2.1 下载激活工具 - HEU_KMS_Activator
+## 2.1 下载 - HEU_KMS_Activator
 
 ```github链接
 https://github.com/zbezj/HEU_KMS_Activator
