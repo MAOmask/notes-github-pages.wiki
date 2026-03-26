@@ -32,6 +32,10 @@ https://www.winrar.com.cn/download.htm
 
 https://www.internetdownloadmanager.com/
 
+激活工具：
+
+https://pan.quark.cn/s/467cfd01864c
+
 设置：
 
 <img width="642" height="801" alt="image" src="https://github.com/user-attachments/assets/ab808dfa-eb1a-4b85-a127-c6eb798d3df7" />
