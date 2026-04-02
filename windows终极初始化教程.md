@@ -270,6 +270,10 @@ https://github.com/chaohershi/cclose/releases
 
 https://www.kaspersky.com.tw/downloads
 
+预设：下载图片后改后缀为cfg
+
+![kaspersky_preset](https://github.com/user-attachments/assets/4023e025-160a-4800-98c5-f8de507282f7)
+
 ## 3.3 办公软件
 
 ### 3.3.1 office全家桶破解 - office Tool Plus
