@@ -244,6 +244,26 @@ https://github.com/chaohershi/cclose/releases
 
 <img width="368" height="188" alt="image" src="https://github.com/user-attachments/assets/a7fa22b7-d464-409d-8374-5f909dfea6b2" />
 
+### 3.1.6 音视图文件压缩 - ffmpeg/3FUI
+
+下载：
+
+[ffmpeg](https://www.ffmpeg.org/download.html)
+
+[3FUI](https://github.com/Lake1059/FFmpegFreeUI/releases)
+
+迁移：
+
+将ffmpeg解压并将bin文件夹所在目录下的所有文件和文件夹移动到FFmpegFreeUI解压后的文件夹内
+
+常用命令:
+
+压缩前后视频评分，看命令行输出的` VMAF score:`
+
+```
+.\bin\ffmpeg.exe -hwaccel cuda -i 压缩后的视频 -hwaccel cuda -i 压缩前的视频 -filter_complex "[0:v][1:v]libvmaf=n_threads=16" -f null -
+```
+
 ## 3.2 安全工具 - 卡巴斯基
 
 下载链接：
