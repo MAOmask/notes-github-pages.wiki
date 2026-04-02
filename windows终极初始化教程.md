@@ -252,6 +252,12 @@ https://github.com/chaohershi/cclose/releases
 
 [3FUI](https://github.com/Lake1059/FFmpegFreeUI/releases)
 
+测试视频下载链接：
+
+https://download.blender.org/durian/movies/
+
+https://ftp.nluug.nl/pub/graphics/blender/demo/movies/ToS/
+
 迁移：
 
 将ffmpeg解压并将bin文件夹内及所在目录下的所有其他文件和文件夹移动到FFmpegFreeUI解压后的文件夹内
