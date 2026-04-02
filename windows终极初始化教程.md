@@ -40,13 +40,13 @@ FDM下载托管[FreeDownloadManager](https://chromewebstore.google.com/detail/fr
 
 网页商城比价[购物党](https://chromewebstore.google.com/detail/%E8%B4%AD%E7%89%A9%E5%85%9A%E8%87%AA%E5%8A%A8%E6%AF%94%E4%BB%B7%E5%B7%A5%E5%85%B7-ai%E7%9C%8B%E5%B7%AE%E8%AF%84%E5%92%8C%E5%95%86%E5%93%81%E5%AF%B9%E6%AF%94/jgphnjokjhjlcnnajmfjlacjnjkhleah)
 
-### 3.1.1 解压软件 - winrar
+### 3.1.2 解压软件 - winrar
 
 下载链接：
 
 https://www.winrar.com.cn/download.htm
 
-### 3.1.2 下载软件 - FDM
+### 3.1.3 下载软件 - FDM
 
 下载链接：
 
@@ -204,7 +204,7 @@ udp://www.nartlof.com:6969/announce
 wss://tracker.openwebtorrent.com:443/announce
 ```
 
-### 3.1.3 截图工具 - pixpin
+### 3.1.4 截图工具 - pixpin
 
 下载：
 
@@ -230,7 +230,7 @@ https://pixpin.cn/
 
 <img width="750" height="474" alt="image" src="https://github.com/user-attachments/assets/b409d55c-7b5a-4d37-9458-183aa38fa7b7" />
 
-### 3.1.4 剪贴板工具 - EcoPaste
+### 3.1.5 剪贴板工具 - EcoPaste
 
 下载链接：
 
@@ -254,7 +254,7 @@ https://github.com/EcoPasteHub/EcoPaste
 
 <img width="598" height="416" alt="image" src="https://github.com/user-attachments/assets/111db20e-b9b3-48b2-ae02-1d9b67a38a57" />
 
-### 3.1.5 窗口置顶工具 - cclose
+### 3.1.6 窗口置顶工具 - cclose
 
 下载链接：
 
@@ -264,7 +264,7 @@ https://github.com/chaohershi/cclose/releases
 
 <img width="368" height="188" alt="image" src="https://github.com/user-attachments/assets/a7fa22b7-d464-409d-8374-5f909dfea6b2" />
 
-### 3.1.6 音视图文件压缩 - ffmpeg/3FUI
+### 3.1.7 音视图文件压缩 - ffmpeg/3FUI
 
 下载：
 
