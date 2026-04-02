@@ -254,14 +254,21 @@ https://github.com/chaohershi/cclose/releases
 
 迁移：
 
-将ffmpeg解压并将bin文件夹所在目录下的所有文件和文件夹移动到FFmpegFreeUI解压后的文件夹内
+将ffmpeg解压并将bin文件夹内及所在目录下的所有其他文件和文件夹移动到FFmpegFreeUI解压后的文件夹内
 
 常用命令:
 
 压缩前后视频评分，看命令行输出的` VMAF score:`
 
 ```
-.\bin\ffmpeg.exe -hwaccel cuda -i 压缩后的视频 -hwaccel cuda -i 压缩前的视频 -filter_complex "[0:v][1:v]libvmaf=n_threads=16" -f null -
+.\ffmpeg.exe -hwaccel cuda -i 压缩后的视频 -hwaccel cuda -i 压缩前的视频 -filter_complex "[0:v][1:v]libvmaf=n_threads=16" -f null -
+```
+
+参数说明:
+
+```
+-hwaccel cuda  # 使用显卡解码
+-filter_complex "[0:v][1:v]libvmaf=n_threads=16  # 使用16位线程加速评分
 ```
 
 ## 3.2 安全工具 - 卡巴斯基
