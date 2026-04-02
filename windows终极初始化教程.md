@@ -20,6 +20,26 @@ https://github.com/zbezj/HEU_KMS_Activator
 
 ## 3.1 基础工具
 
+### 3.1.1 浏览器 - google chrome
+
+下载链接：
+
+https://www.google.com/intl/en_uk/chrome/dr/download/
+
+插件：
+
+脚本插件[脚本猫](https://chromewebstore.google.com/detail/%E8%84%9A%E6%9C%AC%E7%8C%AB/ndcooeababalnlpkfedmmbbbgkljhpjf?hl=zh-CN)
+
+> 小说下载器脚本[小说下载器](https://greasyfork.org/zh-CN/scripts/406070-%E5%B0%8F%E8%AF%B4%E4%B8%8B%E8%BD%BD%E5%99%A8)
+
+卡巴斯基插件[卡巴斯基保护](https://chromewebstore.google.com/detail/kaspersky-protection/ahkjpbeeocnddjkakilopmfdlnjdpcdm?pli=1)
+
+网站拉黑[ublacklist](https://chromewebstore.google.com/detail/ublacklist/pncfbmialoiaghdehhbnbhkkgmjanfhe)
+
+FDM下载托管[FreeDownloadManager](https://chromewebstore.google.com/detail/free-download-manager/ahmpjcflkgiildlgicmcieglgoilbfdp)
+
+网页商城比价[购物党](https://chromewebstore.google.com/detail/%E8%B4%AD%E7%89%A9%E5%85%9A%E8%87%AA%E5%8A%A8%E6%AF%94%E4%BB%B7%E5%B7%A5%E5%85%B7-ai%E7%9C%8B%E5%B7%AE%E8%AF%84%E5%92%8C%E5%95%86%E5%93%81%E5%AF%B9%E6%AF%94/jgphnjokjhjlcnnajmfjlacjnjkhleah)
+
 ### 3.1.1 解压软件 - winrar
 
 下载链接：
