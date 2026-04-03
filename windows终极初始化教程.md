@@ -297,6 +297,29 @@ https://ftp.nluug.nl/pub/graphics/blender/demo/movies/ToS/
 -filter_complex "[0:v][1:v]libvmaf=n_threads=16  # 使用16位线程加速评分
 ```
 
+推荐预设:
+
+```AV1 典藏级高压 (10bit+Opus)
+ffmpeg -hide_banner -nostdin -hwaccel auto -i "<输入文件>" -fps_mode passthrough -c:v libsvtav1 -preset 4 -crf 37 -pix_fmt yuv420p10le  -c:a libopus -ar 48000  -af "aformat=channel_layouts=7.1|6.1|5.1|5.0|4.0|2.1|stereo|mono" -vbr on -b:a 128k "<输出文件>" -y 
+```
+
+```3FUI
+输出容器：.mp4
+正在使用其他自动命名
+解码器：auto
+视频编码类别：AV1
+视频编码器：libsvtav1
+视频编码预设：4
+质量/比特率控制方法：CRF
+质量控制参数：crf = 37
+像素格式：yuv420p10le
+音频编码器：libopus
+采样率：48000
+自定义之前参数：-fps_mode passthrough
+自定义之后参数：-af "aformat=channel_layouts=7.1|6.1|5.1|5.0|4.0|2.1|stereo|mono" -vbr on -b:a 128k
+输出到源文件目录
+```
+
 ## 3.2 安全工具 - 卡巴斯基
 
 下载链接：
