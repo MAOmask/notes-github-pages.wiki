@@ -299,8 +299,8 @@ https://ftp.nluug.nl/pub/graphics/blender/demo/movies/ToS/
 
 推荐预设:
 
-```AV1 典藏级高压 (10bit+Opus)
-ffmpeg -hide_banner -nostdin -hwaccel auto -i "<输入文件>" -fps_mode passthrough -c:v libsvtav1 -preset 4 -crf 37 -pix_fmt yuv420p10le  -c:a libopus -ar 48000  -af "aformat=channel_layouts=7.1|6.1|5.1|5.0|4.0|2.1|stereo|mono" -vbr on -b:a 128k "<输出文件>" -y 
+```AV1
+ffmpeg -hide_banner -y -threads 32 -i <输入文件> -map 0:v:0? -map 0:a? -c:v:0 libaom-av1 -cpu-used:v:0 5 -pix_fmt:v:0 yuv420p10le -crf:v:0 37 -fps_mode passthrough -usage good -aq-mode 2 -lag-in-frames 48 -arnr-strength 3 -arnr-max-frames 3 -row-mt 1 -tile-columns 2 -c:a:0 libopus -b:a:0 128k -ar:a:0 48000 -application audio -af  "aformat=channel_layouts=7.1|6.1|5.1|5.0|4.0|2.1|stereo|mono" <输出文件>
 ```
 
 ```3FUI
