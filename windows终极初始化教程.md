@@ -320,6 +320,41 @@ ffmpeg -hide_banner -y -threads 32 -i <输入文件> -map 0:v:0? -map 0:a? -c:v:
 输出到源文件目录
 ```
 
+### 3.1.8 图片查看器:ImageGlass————替代win自带的软件 (可选)
+
+下载链接：
+
+https://imageglass.org/releases
+
+### 3.1.9 视频查看器:potplayer————替代win自带的软件 (可选)
+
+下载链接：
+
+https://potplayer.info/download/
+
+配置：
+
+**（1）在播放界面点击鼠标右键-选项-播放**，打开设置界面，开始调教 Pot 的进度条，将红框中的部分调整至如下图，其他选项也可参照图中改动。
+
+<img width="751" height="564" alt="image" src="https://github.com/user-attachments/assets/824ab655-70c8-43a6-862f-8f6b21b35603" />
+
+**（2）鼠标快捷键设置**
+
+<img width="751" height="564" alt="image" src="https://github.com/user-attachments/assets/5077b055-4d01-4493-9c25-d2d2241d6362" />
+
+### 3.1.10 预览图查看器:icaros————完善win预览图支持格式 (可选)
+
+下载链接：
+
+https://www.videohelp.com/software/Icaros
+
+配置：
+
+尽量全选所有类型就对啦
+
+<img width="812" height="577" alt="image" src="https://github.com/user-attachments/assets/99b9cf36-f24d-4376-b27a-c87a32fcc659" />
+
+
 ## 3.2 安全工具 - 卡巴斯基
 
 下载链接：
